@@ -23,6 +23,9 @@ export const tools = [
   { name: "Magnific", image: "/images/tools/magnific.png" },
   { name: "Seedance 2.0", image: "/images/tools/seedance.png" },
   { name: "CapCut", image: "/images/tools/capcut.png" },
-  { name: "Facebook Ads", image: "/images/tools/fb-ads.png" },
+  { name: "FB Ads", image: "/images/tools/fb-ads.png" },
   { name: "Google Ads", image: "/images/tools/gg-ads.png" },
 ];
+
+/** Công cụ khác (không có logo riêng) - lấy từ mục kỹ năng/kinh nghiệm, hiện dạng chip ngắn gọn. */
+export const alsoTools = ["TikTok Ads", "WordPress", "Elementor", "Next.js"];

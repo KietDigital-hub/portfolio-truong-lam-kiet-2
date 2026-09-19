@@ -11,9 +11,9 @@ export const vi: SiteContent = {
   htmlLang: "vi",
 
   meta: {
-    title: "Trương Lâm Kiệt · Digital Marketing",
+    title: "Trương Lâm Kiệt · AI Content Creator",
     description:
-      "Portfolio của Trương Lâm Kiệt - sinh viên năm cuối ngành Digital Marketing, Trường Đại học Văn Lang. Thực tập sinh SEO, tập trung ứng dụng AI: agent workflow, tự động hoá và thiết kế web bằng AI.",
+      "Portfolio của Trương Lâm Kiệt - AI content creator, làm video AI cho phim và affiliate. Sinh viên năm cuối Digital Marketing, Trường Đại học Văn Lang, thực tập sinh SEO, làm việc với agent AI, tự động hoá và thiết kế web bằng AI.",
   },
 
   profile: {
@@ -306,5 +306,49 @@ export const vi: SiteContent = {
   footer: {
     allChannels: "Tất cả kênh",
     rights: "Portfolio cá nhân.",
+  },
+
+  story: {
+    loader: "Đang tải",
+    scroll: "Cuộn",
+    sectionWord: "Phần",
+    menuLabel: "Các phần",
+    sections: ["Giới thiệu", "Mục tiêu", "Công cụ thành thạo", "Kinh nghiệm", "Dự án", "Liên hệ"],
+    prologue: {
+      role: "AI Content Creator",
+      pourHint: "Kéo lọ mực để đi tiếp",
+      pourButton: "Hoặc bấm vào đây",
+    },
+    tools: {
+      title: "Các công cụ thành thạo.",
+      description: "Video AI cho phim và affiliate, làm bằng những công cụ này.",
+      focus: ["Video AI phim", "Video AI affiliate", "Nội dung AI"],
+      alsoLabel: "Ngoài ra",
+      hint: "Bấm vào công cụ để xoay",
+    },
+    experience: {
+      openHint: "Bấm vào vòng xoáy để xem mình đã làm gì",
+      openButton: "Xem mình đã làm gì",
+      dialogLabel: "Việc mình đã làm tại TinHolding",
+      close: "Đóng",
+      prev: "Trước",
+      next: "Tiếp",
+      tabKpi: "KPI",
+      tabTakeaway: "Bài học",
+    },
+    project: {
+      placeholderTitle: "Đang bổ sung",
+      placeholderText: "Mình sẽ bổ sung sau.",
+    },
+    finale: {
+      title: "Cùng làm việc",
+      titleAccent: "với mình.",
+      cvTitle: "Đọc CV đầy đủ",
+      backToTop: "Về đầu trang",
+    },
+    noWebgl: {
+      title: "Trang này cần WebGL",
+      text: "Trình duyệt hoặc thiết bị của bạn chưa chạy được canvas 3D. Bạn vẫn có thể đọc CV hoặc liên hệ trực tiếp với mình.",
+    },
   },
 };

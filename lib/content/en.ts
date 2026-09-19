@@ -12,9 +12,9 @@ export const en = {
   htmlLang: "en",
 
   meta: {
-    title: "Truong Lam Kiet · Digital Marketing",
+    title: "Truong Lam Kiet · AI Content Creator",
     description:
-      "Portfolio of Truong Lam Kiet - final-year Digital Marketing student at Van Lang University. SEO intern focused on applied AI: agent workflows, automation and AI-assisted web design.",
+      "Portfolio of Truong Lam Kiet - AI content creator making AI video for film and affiliate. Final-year Digital Marketing student at Van Lang University and SEO intern, working with AI agents, automation and AI-assisted web design.",
   },
 
   profile: {
@@ -305,6 +305,51 @@ export const en = {
   footer: {
     allChannels: "All channels",
     rights: "Personal portfolio.",
+  },
+
+  /** Chữ riêng của trang chủ WebGL (portfolio cuộn) */
+  story: {
+    loader: "Loading",
+    scroll: "Scroll",
+    sectionWord: "Section",
+    menuLabel: "Sections",
+    sections: ["About", "Goals", "Mastered tools", "Experience", "Projects", "Contact"],
+    prologue: {
+      role: "AI Content Creator",
+      pourHint: "Drag the ink bottle to continue",
+      pourButton: "Or tap here",
+    },
+    tools: {
+      title: "Tools I've mastered.",
+      description: "AI video for film and affiliate, made with these tools.",
+      focus: ["AI film video", "AI affiliate video", "AI content"],
+      alsoLabel: "Also",
+      hint: "Tap a tool to spin it",
+    },
+    experience: {
+      openHint: "Click the swirl to see what I did",
+      openButton: "See what I did",
+      dialogLabel: "What I did at TinHolding",
+      close: "Close",
+      prev: "Previous",
+      next: "Next",
+      tabKpi: "KPIs",
+      tabTakeaway: "Takeaway",
+    },
+    project: {
+      placeholderTitle: "Coming soon",
+      placeholderText: "I'll add this later.",
+    },
+    finale: {
+      title: "Let's work",
+      titleAccent: "together.",
+      cvTitle: "Read the full CV",
+      backToTop: "Back to top",
+    },
+    noWebgl: {
+      title: "This site needs WebGL",
+      text: "Your browser or device can't run the 3D canvas. You can still read my CV or reach me directly.",
+    },
   },
 };
 

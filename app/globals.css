@@ -1,7 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  /* Màu lấy chính xác từ computed styles của heynesh.com (trang tham khảo) */
+  /* ---- Bảng màu truyện tranh (trang chủ mới) ---- */
+  --cm-ink: #0b0b0b;
+  --cm-paper: #f4ecd8;
+  --cm-beige: #e6d9bd;
+  --cm-red: #e0261d;
+  --cm-white: #fbf8f0;
+
+  /* ---- Token của giao diện sáng cũ (còn dùng ở /ket-noi) ---- */
   --color-oat: #ffffff;
   --color-oat-card: #ebeada;
   --color-oat-card-2: #dfdece;
@@ -15,6 +22,14 @@
 }
 
 @theme inline {
+  --color-comic-ink: var(--cm-ink);
+  --color-comic-paper: var(--cm-paper);
+  --color-comic-beige: var(--cm-beige);
+  --color-comic-red: var(--cm-red);
+  --color-comic-white: var(--cm-white);
+  --font-comic: var(--nf-anton), Impact, "Arial Black", sans-serif;
+  --font-hand: var(--nf-hand), "Comic Sans MS", cursive;
+
   --color-oat: var(--color-oat);
   --color-oat-card: var(--color-oat-card);
   --color-oat-card-2: var(--color-oat-card-2);
@@ -30,24 +45,270 @@
 }
 
 /* KHÔNG đặt `scroll-behavior: smooth` ở đây: cuộn mượt do Lenis đảm nhiệm,
-   để native smooth-scroll bật cùng lúc sẽ xung đột và làm kẹt lăn chuột
-   sau khi bấm link neo (#about, #skills...). */
+   để native smooth-scroll bật cùng lúc sẽ xung đột và làm kẹt lăn chuột. */
 
 body {
-  background: var(--color-oat);
-  color: var(--color-ink);
-  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  background: var(--cm-ink);
 }
 
 ::selection {
+  background: var(--cm-red);
+  color: var(--cm-white);
+}
+
+/* Giao diện sáng cũ: heading dùng Bricolage như trước. Chỉ áp trong .classic. */
+.classic {
+  background: var(--color-oat);
+  color: var(--color-ink);
+}
+.classic h1,
+.classic h2,
+.classic h3,
+.classic .font-black {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
+.classic ::selection {
   background: var(--color-lime);
   color: var(--color-ink);
 }
 
-/* Heading / display type dùng Bricolage Grotesque thay vì font body */
-h1,
-h2,
-h3,
-.font-black {
-  font-family: var(--font-display), var(--font-sans), sans-serif;
+/* ================================================================== */
+/* UI truyện tranh                                                     */
+/* ================================================================== */
+
+/* Đặt trong @layer components để các class tiện ích của Tailwind (absolute, grid, rotate...)
+   luôn thắng khi cần ghi đè; CSS không nằm trong layer sẽ thắng mọi utility. */
+@layer components {
+  /* Ô thoại/chú thích: giấy be, viền mực dày, bóng cứng lệch (không blur) */
+  .cm-caption {
+    position: relative;
+    background: var(--cm-paper);
+    color: var(--cm-ink);
+    border: 3px solid var(--cm-ink);
+    box-shadow: 7px 7px 0 var(--cm-ink);
+  }
+  .cm-caption--ink {
+    background: var(--cm-ink);
+    color: var(--cm-paper);
+    border-color: var(--cm-paper);
+    box-shadow: 7px 7px 0 var(--cm-red);
+  }
+  .cm-caption--red {
+    background: var(--cm-red);
+    color: var(--cm-white);
+    box-shadow: 7px 7px 0 var(--cm-ink);
+  }
+
+  /* Đuôi bong bóng thoại chĩa xuống (dùng cho gợi ý kéo lọ mực) */
+  .cm-tail::after {
+    content: "";
+    position: absolute;
+    right: 14%;
+    bottom: -17px;
+    width: 26px;
+    height: 26px;
+    background: inherit;
+    border-right: 3px solid var(--cm-ink);
+    border-bottom: 3px solid var(--cm-ink);
+    transform: rotate(45deg) skew(8deg, 8deg);
+  }
+
+  .cm-title {
+    font-family: var(--font-comic);
+    text-transform: uppercase;
+    line-height: 1.08;
+    letter-spacing: 0.012em;
+  }
+
+  .cm-hand {
+    font-family: var(--font-hand);
+  }
+
+  /* Nhãn chương nghiêng như tem dán */
+  .cm-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.3rem 0.8rem;
+    font-family: var(--font-comic);
+    font-size: 0.85rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--cm-paper);
+    background: var(--cm-ink);
+    border: 2px solid var(--cm-paper);
+    box-shadow: 4px 4px 0 var(--cm-red);
+    transform: rotate(-2deg);
+  }
+  .cm-kicker b {
+    color: var(--cm-red);
+    font-weight: 400;
+  }
+
+  .cm-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.12rem 0.55rem;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cm-ink);
+    background: var(--cm-beige);
+    border: 2px solid var(--cm-ink);
+  }
+
+  .cm-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.7rem 1.25rem;
+    font-family: var(--font-comic);
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--cm-white);
+    background: var(--cm-red);
+    border: 3px solid var(--cm-ink);
+    box-shadow: 5px 5px 0 var(--cm-ink);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .cm-btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 8px 8px 0 var(--cm-ink);
+  }
+  .cm-btn:active {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--cm-ink);
+  }
+  .cm-btn--paper {
+    color: var(--cm-ink);
+    background: var(--cm-paper);
+  }
+
+  /* Khung tranh (panel) */
+  .cm-panel {
+    position: relative;
+    overflow: hidden;
+    background: var(--cm-paper);
+    color: var(--cm-ink);
+    border: 4px solid var(--cm-ink);
+    box-shadow: 10px 10px 0 var(--cm-ink);
+  }
+
+  /* Chấm halftone trang trí (tô bằng currentColor) */
+  .cm-dots {
+    background-image: radial-gradient(currentColor 26%, transparent 28%);
+    background-size: 9px 9px;
+  }
+
+  /* Con trỏ tuỳ biến: vòng trắng + mix-blend difference => thấy rõ trên cả nền sáng lẫn tối */
+  .cm-cursor {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    width: 22px;
+    height: 22px;
+    border: 3px solid #fff;
+    border-radius: 9999px;
+    mix-blend-mode: difference;
+    pointer-events: none;
+    opacity: 0;
+    transition: width 0.18s ease, height 0.18s ease, background-color 0.18s ease, opacity 0.2s ease;
+  }
+  html.has-cursor .cm-cursor {
+    opacity: 1;
+  }
+  html.has-cursor,
+  html.has-cursor * {
+    cursor: none !important;
+  }
+  html[data-cursor="grab"] .cm-cursor {
+    width: 68px;
+    height: 68px;
+  }
+  html[data-cursor="grabbing"] .cm-cursor {
+    width: 46px;
+    height: 46px;
+    background-color: #fff;
+  }
+  html[data-cursor="pointer"] .cm-cursor {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0.9);
+  }
+
+  /* Lớp phủ chữ của từng chương: ẩn mặc định, GSAP bật/tắt theo tiến độ cuộn.
+     pointer-events: none để chuột/chạm xuyên xuống canvas (kéo lọ mực, chọc sticker...). */
+  .chapter-ov {
+    position: absolute;
+    inset: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .chapter-ov[data-first="true"] {
+    visibility: visible;
+  }
+  .chapter-ov a,
+  .chapter-ov button,
+  .chapter-ov [data-interactive] {
+    pointer-events: auto;
+  }
+}
+
+@keyframes cm-pop {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.94) rotate(-1deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes cm-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.cm-pop {
+  animation: cm-pop 0.28s cubic-bezier(0.2, 1, 0.3, 1) both;
+}
+.cm-pop-bg {
+  animation: cm-fade 0.2s ease-out both;
+}
+
+@keyframes cm-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(7px);
+  }
+}
+.cm-bounce {
+  animation: cm-bounce 1.3s ease-in-out infinite;
+}
+
+@keyframes cm-stripes {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 40px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cm-bounce,
+  .cm-pop,
+  .cm-pop-bg {
+    animation: none;
+  }
 }
