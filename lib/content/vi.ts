@@ -2,8 +2,8 @@ import type { SiteContent } from "./en";
 
 /**
  * Bản tiếng Việt. Cấu trúc phải khớp `SiteContent` (định nghĩa trong en.ts).
- * Dịch sát nội dung CV thật, không thêm số liệu/dự án mới.
- * Chỉ dùng gạch ngắn "-", không dùng em-dash.
+ * Không bịa số liệu/dự án, không viết câu sến, tự phong.
+ * Không dùng em-dash; gạch ngắn "-" chỉ dùng cho khoảng (năm, ngày).
  */
 export const vi: SiteContent = {
   langName: "Tiếng Việt",
@@ -11,51 +11,52 @@ export const vi: SiteContent = {
   htmlLang: "vi",
 
   meta: {
-    title: "Trương Lâm Kiệt · AI Content Creator",
+    title: "Trương Lâm Kiệt · Sản xuất Video AI Thương mại",
     description:
-      "Portfolio của Trương Lâm Kiệt - AI content creator, làm video AI cho phim và affiliate. Sinh viên năm cuối Digital Marketing, Trường Đại học Văn Lang, thực tập sinh SEO, làm việc với agent AI, tự động hoá và thiết kế web bằng AI.",
+      "Trương Lâm Kiệt, sản xuất video AI thương mại và làm digital marketing tại TP. Hồ Chí Minh. Phim AI đồng nhất nhân vật, video quảng bá sản phẩm và video UGC làm bằng AI tạo sinh, dựng cảnh 3D với Claude MCP + Blender. Digital Marketing, Trường Đại học Văn Lang.",
   },
 
   profile: {
     name: "Trương Lâm Kiệt",
-    roleShort: "Sinh viên năm cuối Digital Marketing",
-    roleTag: "Thực tập sinh Digital Marketing",
+    roleShort: "Chuyên viên Sản xuất Video AI Thương mại & Digital Marketing",
+    heroTags: ["Video AI Quảng cáo & UGC", "Tự động hóa Claude MCP + Blender", "Digital Marketing"],
     location: "TP. Hồ Chí Minh",
     dobLabel: "Ngày sinh",
     dob: "16/03/2005",
     school: "Trường Đại học Văn Lang",
-    major: "Chuyên ngành Digital Marketing",
+    major: "Digital Marketing",
+    education: "Digital Marketing, Trường Đại học Văn Lang (đã hoàn thành chương trình, đang chờ nhận bằng)",
     schoolYears: "2023-2026",
-    tagline: "Một marketer làm được bằng AI, không chỉ nói về AI.",
+    tagline: "Video AI quảng bá sản phẩm và UGC, do người biết chạy quảng cáo làm.",
     heroDescription:
-      "Mình đi sâu vào AI ứng dụng - agent workflow, tự động hoá và thiết kế web bằng AI - rồi dùng chính bộ công cụ đó để chạy trọn vẹn một đầu việc marketing.",
+      "Làm phim AI đồng nhất nhân vật, video quảng bá sản phẩm và video UGC bằng AI tạo sinh, dựng cảnh 3D với Claude MCP + Blender. Trước đó học Digital Marketing tại Văn Lang và thực tập SEO tại TinHolding.",
   },
 
   heroStats: [
-    { value: "8", label: "công cụ AI dùng mỗi ngày" },
-    { value: "3", label: "nền tảng agent AI đang build" },
+    { value: "8", label: "công cụ AI đang dùng" },
+    { value: "3", label: "nền tảng quảng cáo đã chạy" },
   ],
 
   metrics: [
     { value: "8", suffix: "", label: "Công cụ AI đang dùng" },
-    { value: "3", suffix: "", label: "Nền tảng agent AI" },
-    { value: "1", suffix: "", label: "Kênh video AI đã ra mắt" },
-    { value: "2026", suffix: "", label: "Tốt nghiệp · Văn Lang" },
+    { value: "3", suffix: "", label: "Nền tảng quảng cáo" },
+    { value: "2026", suffix: "", label: "Thực tập SEO · TinHolding" },
+    { value: "2026", suffix: "", label: "Hoàn thành chương trình · Văn Lang" },
   ],
 
   hero: {
-    headline: ["Digital Marketing,", "vận hành bằng AI.", "Làm trọn từ đầu đến cuối."],
-    caption: ["Sinh viên Digital Marketing.", "Đó là Kiệt."],
-    ctaContact: "Liên hệ ngay",
-    ctaSkills: "Xem bộ công cụ AI",
-    badgeTools: "công cụ AI dùng mỗi ngày",
-    badgeAgents: "nền tảng agent AI",
-    traits: ["Ưu tiên AI", "Agent", "Tự động hoá", "Web bằng AI", "Dữ liệu"],
+    headline: ["Video AI sản phẩm.", "Quảng cáo UGC.", "Digital marketing."],
+    caption: ["Sản xuất video AI và digital marketing.", "Trương Lâm Kiệt."],
+    ctaContact: "Liên hệ",
+    ctaSkills: "Xem công cụ",
+    badgeTools: "công cụ AI đang dùng",
+    badgeAgents: "nền tảng quảng cáo đã chạy",
+    traits: ["Video AI", "Quảng cáo UGC", "Claude MCP", "Blender", "Chạy quảng cáo"],
   },
 
   about: {
-    eyebrow: "Mục tiêu nghề nghiệp",
-    titleLines: ["Từ học nền tảng đến một marketer", "tự dựng được hệ thống AI đầu-cuối."],
+    eyebrow: "Lộ trình",
+    titleLines: ["Digital Marketing tại Văn Lang,", "SEO tại TinHolding, giờ làm video AI."],
     readMore: "Xem thêm",
     outsideWork: "Ngoài giờ làm",
     close: "Đóng",
@@ -63,36 +64,28 @@ export const vi: SiteContent = {
 
   timeline: [
     {
-      year: "2023",
+      year: "2023-2026",
       icon: "graduation",
-      title: "Nơi bắt đầu",
-      blurb: "Nhập học ngành Digital Marketing, Trường Đại học Văn Lang.",
+      title: "Trường Đại học Văn Lang",
+      blurb: "Digital Marketing. Đã hoàn thành chương trình, đang chờ nhận bằng.",
       detail:
-        "Mình chọn Digital Marketing vì muốn hiểu cách một thương hiệu tiếp cận đúng người vào đúng thời điểm dựa trên dữ liệu - chứ không phải đoán mò.",
-    },
-    {
-      year: "2025",
-      icon: "users",
-      title: "Đứng ra dẫn, không đứng nhìn",
-      blurb: "Nhận vai trò Leader ở hai đề án học phần liên tiếp.",
-      detail:
-        "Từ kế hoạch digital marketing đến dựng nguyên một website - mình lên kế hoạch, điều phối nhóm và tự tay làm chứ không chỉ đứng chỉ việc.",
+        "Hoàn thành chương trình đào tạo chuyên ngành Digital Marketing, tập trung vào hành vi khách hàng, triển khai chiến dịch và chiến lược nội dung.",
     },
     {
       year: "2026",
       icon: "briefcase",
-      title: "Việc thật, deadline thật",
-      blurb: "Thực tập sinh SEO tại TIN Holdings - KPI thật, review thật.",
+      title: "Thực tập sinh SEO, TinHolding",
+      blurb: "Hoàn thành kỳ thực tập tháng 9/2026.",
       detail:
-        "Ba tháng (22/5 - 22/8/2026) làm SEO thật: thiết kế lại website WordPress, research từ khoá và lên outline, viết - đăng - tối ưu bài chuẩn SEO, đi backlink offpage theo KPI tuần và báo cáo tiến độ đều đặn.",
+        "Thực hiện quy trình SEO On-page/Off-page, nghiên cứu từ khóa, tối ưu bài viết và quản trị nội dung website WordPress theo KPI hàng tuần.",
     },
     {
-      year: "2026",
+      year: "Hiện tại",
       icon: "flag",
-      title: "Dồn toàn lực vào AI",
-      blurb: "Xây bộ kỹ năng marketing mà AI gánh phần việc nặng.",
+      title: "Sản xuất Video AI & Performance Marketing",
+      blurb: "Video quảng bá sản phẩm và video UGC.",
       detail:
-        "Hướng đi hiện tại: trở thành marketer thiết kế được một quy trình AI - agent, tự động hoá, dựng web bằng AI - và dùng nó để chạy chiến dịch nhanh và tốt hơn một đội làm tay.",
+        "Kết hợp AI tạo sinh, tự động hóa 3D (Claude MCP + Blender) và kinh nghiệm chạy quảng cáo thực tế để sản xuất video quảng bá sản phẩm và video UGC chuyển đổi cao.",
     },
   ],
 
@@ -104,76 +97,76 @@ export const vi: SiteContent = {
 
   skillsSection: {
     eyebrow: "Kỹ năng & Công cụ",
-    title: "Bộ công cụ AI mình làm việc cùng.",
+    title: "Việc mình làm và công cụ mình dùng.",
     description:
-      "Agent, tự động hoá và thiết kế có AI hỗ trợ - bộ công cụ mình dùng để đưa một đầu việc marketing từ ý tưởng đến lúc lên sóng.",
+      "Video thương mại bằng AI tạo sinh, cảnh 3D sản phẩm trong Blender do Claude điều khiển qua MCP, cùng mảng SEO và quảng cáo trả phí.",
   },
 
   skills: [
     {
-      icon: "sparkles",
-      title: "AI Agent & Điều phối",
+      icon: "film",
+      title: "Phim AI & Đồng nhất nhân vật",
       description:
-        "Mình làm việc với agent AI mỗi ngày - Claude Code trên terminal để build, OpenClaw cho các tác vụ agent mã nguồn mở - giao cho chúng việc thật thay vì hỏi vài câu rời rạc.",
-      chips: ["Claude Code", "OpenClaw", "Agent workflow", "Thiết kế prompt"],
-    },
-    {
-      icon: "globe",
-      title: "Thiết kế web bằng AI",
-      description:
-        "Mình thiết kế và dựng website chạy thật bằng Claude Code - bố cục, UI/UX, hiệu ứng và responsive - rồi đưa lên production. Chính portfolio này là một ví dụ.",
-      chips: ["Claude Code", "UI/UX", "Next.js", "Responsive", "WordPress"],
-    },
-    {
-      icon: "workflow",
-      title: "Tự động hoá quy trình",
-      description:
-        "Nối các ứng dụng và mô hình AI lại với nhau trong n8n để phần việc marketing lặp đi lặp lại - pipeline nội dung, báo cáo, đăng bài - tự chạy thay vì ngốn cả tuần.",
-      chips: ["n8n", "Webhook", "Tích hợp API", "Báo cáo tự động"],
+        "Phim ngắn làm bằng AI với nhân vật giữ nguyên qua các cảnh: thiết kế nhân vật, bảng tham chiếu và storyboard, rồi tạo từng cảnh và dựng phim.",
+      chips: ["Phim AI", "Đồng nhất nhân vật", "Storyboard", "Seedance", "CapCut"],
     },
     {
       icon: "palette",
-      title: "Nội dung & Sáng tạo bằng AI",
+      title: "Video AI Sản phẩm & UGC",
       description:
-        "Làm chữ, hình và video bằng AI từ đầu đến cuối: lên ý tưởng và kịch bản, tạo hình ảnh bằng AI, phóng nét, rồi dựng và đăng.",
-      chips: ["ChatGPT", "Claude", "Seedance", "Magnific", "CapCut"],
+        "Video quảng bá sản phẩm và video quảng cáo dạng UGC làm bằng AI tạo sinh: kịch bản và shot list, hình và clip AI, upscale, rồi dựng nhiều bản quảng cáo trên CapCut.",
+      chips: ["Seedance", "Magnific", "ChatGPT", "Claude", "CapCut"],
+    },
+    {
+      icon: "sparkles",
+      title: "3D với Claude MCP + Blender",
+      description:
+        "Claude kết nối với Blender qua MCP để dựng cảnh sản phẩm, ánh sáng và chuyển động camera từ câu lệnh. Bản render dùng làm ảnh sản phẩm hoặc khung hình đầu cho video AI.",
+      chips: ["Claude MCP", "Blender", "Cảnh 3D sản phẩm"],
+    },
+    {
+      icon: "workflow",
+      title: "Agent AI & Tự động hóa",
+      description:
+        "Claude Code và OpenClaw cho các tác vụ agent. n8n để nối ứng dụng với mô hình AI, cho các việc lặp lại như pipeline nội dung và báo cáo tự chạy.",
+      chips: ["Claude Code", "OpenClaw", "n8n", "Webhook"],
     },
     {
       icon: "search",
       title: "SEO",
       description:
-        "Viết content chuẩn SEO, research từ khoá, tối ưu on-page và đi backlink offpage trên WordPress - tích luỹ trong kỳ thực tập tại TIN Holdings.",
-      chips: ["Content SEO", "Research từ khoá", "Backlink", "WordPress"],
+        "Nghiên cứu từ khóa, lên outline, viết bài SEO, tối ưu on-page và làm backlink off-page trên WordPress theo KPI hàng tuần tại TinHolding.",
+      chips: ["Content SEO", "Nghiên cứu từ khóa", "Backlink", "WordPress"],
     },
     {
       icon: "megaphone",
-      title: "Quảng cáo số",
+      title: "Quảng cáo trả phí",
       description:
-        "Trực tiếp lên chiến dịch, nhắm nhóm đối tượng và quản lý ngân sách trên các nền tảng quảng cáo chính.",
+        "Lên chiến dịch, nhắm đối tượng và quản lý ngân sách trên Facebook, Google và TikTok Ads, kèm thử nghiệm các phiên bản video quảng cáo với nhau.",
       chips: ["Facebook Ads", "Google Ads", "TikTok Ads", "Quản lý ngân sách"],
     },
   ],
 
   experience: {
     eyebrow: "Kinh nghiệm làm việc",
-    introTitle: ["Ba tháng", "làm SEO thật, tại", "một công ty thật."],
-    introLead: "Không phải bài tập trên lớp - ",
-    introHighlight1: "deadline thật",
-    introMid: ", ",
-    introHighlight2: "KPI hàng tuần",
-    introTail: ", và có người review từng đầu việc.",
-    scrollHint: "Cuộn để xem mình phụ trách những gì",
+    introTitle: ["Thực tập sinh SEO", "tại TinHolding,", "tháng 5 đến tháng 9/2026."],
+    introLead: "Kết quả được đo theo ",
+    introHighlight1: "KPI hàng tuần",
+    introMid: " và ",
+    introHighlight2: "được nhóm duyệt",
+    introTail: ".",
+    scrollHint: "Cuộn để xem các đầu việc",
     role: "Thực tập sinh SEO",
-    company: "TIN Holdings",
+    company: "TinHolding",
     companyUrl: "https://tinholdings.com/",
-    period: "22/5/2026 - 22/8/2026",
-    status: "Đang diễn ra",
-    kpiLabel: "KPI được giao",
+    period: "05/2026 - 09/2026",
+    status: "Đã hoàn thành",
+    kpiLabel: "KPI hàng tuần",
     kpis: ["7 bài mới / tuần", "10 bài tối ưu / tuần", "100 backlink / tuần"],
     takeaway:
-      "SEO không dừng ở chuyện viết. Phải hiểu cấu trúc nội dung của cả website, biết bài nào đỡ cho bài nào, và mỗi tuần phải chứng minh được bằng con số cụ thể.",
-    takeawayLabel: "Điều kỳ thực tập dạy mình",
-    cta: "Liên hệ ngay",
+      "Mỗi bài viết phải khớp với cấu trúc nội dung của cả site: nhắm từ khóa nào, hỗ trợ pillar nào, liên kết tới trang nào. Số liệu hàng tuần cho thấy việc gì đã thật sự xong.",
+    takeawayLabel: "Điều rút ra",
+    cta: "Liên hệ",
     groups: [
       {
         index: "01",
@@ -182,7 +175,7 @@ export const vi: SiteContent = {
         tags: ["WordPress", "Elementor", "UI/UX"],
         points: [
           "Thiết kế lại giao diện blog: trang chủ, trang giới thiệu và mẫu trang bài viết",
-          "Xử lý lỗi hiển thị ở sidebar và trang bài viết, kiểm tra kỹ bản mobile",
+          "Sửa lỗi hiển thị ở sidebar và trang bài viết, kiểm tra bản mobile",
         ],
       },
       {
@@ -191,56 +184,60 @@ export const vi: SiteContent = {
         image: "/images/deco-content.jpg",
         tags: ["Content SEO", "Research", "Outline"],
         points: [
-          "Viết và đăng bài chuẩn SEO 1.000-1.200 chữ, kèm 3-7 hình tự thiết kế theo bộ nhận diện",
-          "Research từ khoá và lên outline, phân loại nội dung theo cấp 0/1/2 với từ khoá chính, pillar và URL rõ ràng",
+          "Viết và đăng bài SEO 1.000-1.200 chữ, mỗi bài kèm 3-7 hình tự thiết kế theo bộ nhận diện",
+          "Nghiên cứu từ khóa và lên outline, phân nội dung theo cấp 0/1/2 với từ khóa chính, pillar và URL",
         ],
       },
       {
         index: "03",
-        title: "Tối ưu & Offpage",
+        title: "Tối ưu & Off-page",
         image: "/images/deco-analytics.jpg",
         tags: ["On-page", "Liên kết nội bộ", "Backlink"],
         points: [
-          "Tối ưu bài cũ: bổ sung nội dung, viết lại thẻ meta (title, description) và sửa liên kết nội bộ",
-          "Rà soát và liệt kê các bài trùng từ khoá để gộp hoặc định vị lại, tránh tự cạnh tranh nhau",
-          "Đi backlink offpage: profile chuẩn NAP, forum, blog 2.0 và Google Sites cho hệ thống website vệ tinh",
+          "Tối ưu bài cũ: bổ sung nội dung, viết lại meta title và description, sửa liên kết nội bộ",
+          "Liệt kê các bài trùng từ khóa để gộp hoặc định vị lại",
+          "Làm backlink off-page: profile chuẩn NAP, forum, blog 2.0 và Google Sites cho hệ thống website vệ tinh",
         ],
       },
     ],
   },
 
   aiProject: {
-    eyebrow: "Dự án AI",
-    title: "Một dự án AI mình đã làm ra thật",
-    subtitle: "Video meme người que dựng hoàn toàn bằng công cụ AI",
-    youtubeId: "qFIIl43Au94",
-    youtubeUrl: "https://www.youtube.com/watch?v=qFIIl43Au94",
-    channel: "Kaz AI",
-    channelSuffix: "kênh",
-    madeWithAi: "Làm bằng AI",
-    watch: "Xem trên YouTube",
-    playLabel: "Phát video",
+    eyebrow: "Sản phẩm làm ra",
+    title: "Video AI sản phẩm & UGC",
     description:
-      "Nằm trong mảng dịch vụ AI của mình: một video meme người que mà AI tham gia ở mọi khâu - từ ý tưởng, kịch bản đến hình ảnh và hậu kỳ.",
-    tags: ["Video AI", "Nội dung meme", "Video ngắn", "CapCut"],
+      "Video thương mại ngắn cho sản phẩm: ảnh và clip sản phẩm tạo bằng AI, video quảng cáo dạng UGC, mỗi video có nhiều bản cắt để test quảng cáo.",
+    tags: ["Video sản phẩm", "Quảng cáo UGC", "Seedance", "Magnific", "CapCut"],
     points: [
-      "Lên ý tưởng và viết kịch bản meme ngắn bằng ChatGPT/Claude.",
-      "Tạo hình ảnh và nhân vật người que bằng AI thay vì thuê designer.",
-      "Dựng, canh nhịp và đăng video trên CapCut dưới dạng nội dung ngắn.",
+      "Kịch bản, hook và shot list viết cùng ChatGPT và Claude.",
+      "Ảnh và clip sản phẩm tạo bằng Magnific và Seedance, sau đó upscale.",
+      "Dựng trên CapCut thành nhiều bản khác hook và độ dài để test quảng cáo.",
     ],
   },
 
-  achievement: {
-    eyebrow: "Thành tựu",
-    heading: "Tự học, tự làm, tự đo kết quả.",
-    title: "Sản xuất nội dung bằng AI",
-    year: "2026",
-    badgeTop: "AI",
-    badgeBottom: "chạy suốt quy trình",
+  aiFilm: {
+    eyebrow: "Sản phẩm làm ra",
+    title: "Phim AI đồng nhất nhân vật",
+    description:
+      "Phim ngắn làm bằng AI, nhân vật giữ nguyên khuôn mặt, tóc và trang phục qua từng cảnh quay và từng phân cảnh.",
+    tags: ["Phim AI", "Đồng nhất nhân vật", "Storyboard", "CapCut"],
     points: [
-      "Tự xây và vận hành kênh TikTok cá nhân từ đầu đến cuối - ý tưởng, quay, dựng và tối ưu theo xu hướng - đạt 1.000 follower đầu tiên hoàn toàn tự nhiên.",
-      "Thử nghiệm có hệ thống các format video ngắn và hiểu được cách thuật toán phân phối ưu tiên chúng, tăng lượt tiếp cận mà không tốn tiền quảng cáo.",
-      "Rút ngắn đáng kể thời gian sản xuất nhờ chạy cả quy trình qua CapCut cùng các công cụ AI cho ý tưởng, hình ảnh và hậu kỳ.",
+      "Thiết kế nhân vật trước, làm bảng tham chiếu (chính diện, góc nghiêng, biểu cảm) dùng cho mọi cảnh.",
+      "Mỗi cảnh được tạo từ bộ tham chiếu đó để nhân vật không bị lệch giữa các cảnh quay.",
+      "Ghép các cảnh thành phim trên CapCut.",
+    ],
+  },
+
+  workflow: {
+    eyebrow: "Quy trình",
+    badgeTop: "3D",
+    badgeBottom: "Tự động hóa 3D",
+    heading: "Cảnh 3D sản phẩm dựng từ câu lệnh.",
+    title: "Claude MCP + Blender",
+    points: [
+      "Claude điều khiển Blender qua MCP và dựng cảnh từ câu lệnh: vật thể, chất liệu, ánh sáng và camera.",
+      "Đổi góc máy, nền hoặc ánh sáng chỉ cần thêm một câu lệnh.",
+      "Bản render dùng làm ảnh sản phẩm trong quảng cáo hoặc khung hình đầu cho video AI.",
     ],
   },
 
@@ -249,7 +246,7 @@ export const vi: SiteContent = {
     titleBefore: "CV ",
     titleAccent: "đầy đủ",
     titleAfter: " của mình",
-    description: "Bản PDF mới nhất - đọc ngay tại đây hoặc tải về.",
+    description: "Bản PDF mới nhất. Đọc tại đây hoặc tải về.",
     versionLabel: "Phiên bản CV",
     download: "Tải CV (PDF)",
     open: "Mở file PDF",
@@ -257,38 +254,36 @@ export const vi: SiteContent = {
   },
 
   cta: {
-    eyebrow: "Sẵn sàng bắt đầu",
-    title: "Muốn cùng làm gì đó với AI?",
-    text: "Mình đang tìm vị trí thực tập hoặc full-time Digital Marketing để đưa AI vào chạy chiến dịch thật. Rất mong được trao đổi.",
+    eyebrow: "Liên hệ",
+    title: "Cần video sản phẩm hoặc người làm digital marketing?",
+    text: "Mình nhận vị trí Digital Marketing và việc freelance video AI (video sản phẩm, quảng cáo UGC). Gửi email hoặc nhắn tin cho mình.",
     email: "Gửi email",
   },
 
   connect: {
     eyebrow: "Kết nối",
     titleBefore: "Tìm mình ",
-    titleAccent: "ở mọi nơi",
-    description: "Bấm vào logo để mở thẳng kênh đó.",
+    titleAccent: "trên mạng",
+    description: "Bấm vào logo để mở kênh đó.",
     pageDescription:
-      "Toàn bộ tài khoản thật của mình gom về một chỗ - bấm vào logo để mở kênh tương ứng. Cách nhanh nhất để liên hệ vẫn là Facebook hoặc email.",
+      "Toàn bộ tài khoản của mình ở một chỗ. Bấm vào logo để mở kênh tương ứng. Facebook hoặc email là cách liên hệ nhanh nhất.",
     home: "Trang chủ",
     linkBioBadge: "Link in bio",
-    linkBioTitle: ["Tất cả link của mình", "gom về một chỗ"],
-    linkBioText:
-      "Một trang duy nhất chứa cả {count} kênh - mạng xã hội, portfolio, code và liên hệ. Nếu chỉ mở một link, hãy mở link này.",
-    outroTitle: "{count} kênh - một người",
-    outroText:
-      "Mỗi kênh là một mảnh của cùng một câu chuyện: học Digital Marketing, làm SEO thật và mỗi ngày đều làm việc cùng AI. Nếu thấy phù hợp, nhắn cho mình nhé.",
+    linkBioTitle: ["Tất cả link của mình", "ở một chỗ"],
+    linkBioText: "Một trang chứa cả {count} kênh: mạng xã hội, portfolio, code và liên hệ.",
+    outroTitle: "{count} kênh",
+    outroText: "Mạng xã hội, portfolio và thông tin liên hệ. Facebook hoặc email là cách liên hệ nhanh nhất.",
     outroExperience: "Xem kinh nghiệm",
-    outroContact: "Liên hệ ngay",
+    outroContact: "Liên hệ",
   },
 
   nav: {
     links: [
       { href: "#home", label: "Trang chủ" },
-      { href: "#about", label: "Mục tiêu" },
+      { href: "#about", label: "Lộ trình" },
       { href: "#skills", label: "Kỹ năng" },
       { href: "#experience", label: "Kinh nghiệm" },
-      { href: "#ai-project", label: "Dự án AI" },
+      { href: "#ai-project", label: "Dự án" },
       { href: "#cv", label: "CV" },
       { href: "#connect", label: "Kết nối" },
     ],
@@ -299,8 +294,8 @@ export const vi: SiteContent = {
 
   sidebar: {
     statTools: "Công cụ AI",
-    statAgents: "Agent AI",
-    cta: "Liên hệ ngay",
+    statAgents: "Nền tảng quảng cáo",
+    cta: "Liên hệ",
   },
 
   footer: {
@@ -313,32 +308,33 @@ export const vi: SiteContent = {
     scroll: "Cuộn",
     sectionWord: "Phần",
     menuLabel: "Các phần",
-    sections: ["Giới thiệu", "Mục tiêu", "Công cụ thành thạo", "Kinh nghiệm", "Dự án", "Liên hệ"],
+    sections: ["Giới thiệu", "Lộ trình", "Công cụ", "Kinh nghiệm", "Dự án", "Liên hệ"],
     prologue: {
-      role: "AI Content Creator",
+      role: "Chuyên viên Sản xuất Video AI Thương mại & Digital Marketing",
       pourHint: "Kéo lọ mực để đi tiếp",
       pourButton: "Hoặc bấm vào đây",
     },
     tools: {
-      title: "Các công cụ thành thạo.",
-      description: "Video AI cho phim và affiliate, làm bằng những công cụ này.",
-      focus: ["Video AI phim", "Video AI affiliate", "Nội dung AI"],
+      title: "Công cụ mình dùng.",
+      description:
+        "AI tạo sinh cho phim, video sản phẩm và hình ảnh, Blender với Claude MCP cho 3D, cùng các công cụ quảng cáo và SEO.",
+      focus: ["Phim AI đồng nhất nhân vật", "Video AI sản phẩm", "Quảng cáo UGC", "Claude MCP + Blender"],
       alsoLabel: "Ngoài ra",
       hint: "Bấm vào công cụ để xoay",
     },
     experience: {
-      openHint: "Bấm vào vòng xoáy để xem mình đã làm gì",
-      openButton: "Xem mình đã làm gì",
+      openHint: "Bấm vào vòng xoáy để xem các đầu việc",
+      openButton: "Xem các đầu việc",
       dialogLabel: "Việc mình đã làm tại TinHolding",
       close: "Đóng",
       prev: "Trước",
       next: "Tiếp",
       tabKpi: "KPI",
-      tabTakeaway: "Bài học",
+      tabTakeaway: "Điều rút ra",
     },
     project: {
-      placeholderTitle: "Đang bổ sung",
-      placeholderText: "Mình sẽ bổ sung sau.",
+      placeholderTitle: "Sắp có video mẫu",
+      placeholderText: "Video mẫu sẽ được đặt ở đây.",
     },
     finale: {
       title: "Cùng làm việc",

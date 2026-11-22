@@ -18,7 +18,7 @@ const BACKDROP: BackdropOpts = {
   rays: 30,
   center: [0.7, 0.5],
   dots: "#3a3530",
-  dotAmt: 0.6,
+  dotAmt: 0.45,
   dotScale: 50,
   dotDir: [0, -1],
 };
@@ -26,7 +26,7 @@ const BACKDROP: BackdropOpts = {
 const LAYERS: LayerSpec[] = [
   { key: "burstA", z: -30, x: 0.42, y: 0, w: 1.05, tint: PALETTE.red, scroll: { rot: -0.4, dz: 3 } },
   { key: "brushB", z: -12, ww: 1.4, y: -0.9, rot: 0.08, tint: PALETTE.red, scroll: { dx: -0.3 } },
-  ...sparkles(12, 31, { z: [-26, -6], size: [0.04, 0.12], tint: PALETTE.paper, spread: [1, 0.92] }),
+  ...sparkles(6, 31, { z: [-26, -6], size: [0.04, 0.12], tint: PALETTE.paper, spread: [1, 0.92] }),
 ];
 
 export default function Tools({ art }: { art: Art }) {

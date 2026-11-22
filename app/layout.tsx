@@ -28,9 +28,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Truong Lam Kiet · AI Content Creator",
+  title: "Truong Lam Kiet · AI Commercial Video Creator",
   description:
-    "Portfolio of Truong Lam Kiet - AI content creator making AI video for film and affiliate. Final-year Digital Marketing student at Van Lang University and SEO intern, working with AI agents, automation and AI-assisted web design.",
+    "Truong Lam Kiet, AI commercial video creator and digital marketer in Ho Chi Minh City. AI films with consistent characters, AI product videos and UGC ads made with generative AI and a Claude MCP + Blender 3D workflow. Digital Marketing, Van Lang University.",
 };
 
 export const viewport: Viewport = {

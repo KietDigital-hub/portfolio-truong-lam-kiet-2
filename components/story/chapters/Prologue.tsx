@@ -42,7 +42,11 @@ export function Prologue() {
             {s.role}
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <span className="cm-chip">{t.profile.roleTag}</span>
+            {t.profile.heroTags.map((tag) => (
+              <span key={tag} className="cm-chip">
+                {tag}
+              </span>
+            ))}
             <span className="cm-chip">{t.profile.location}</span>
           </div>
         </div>

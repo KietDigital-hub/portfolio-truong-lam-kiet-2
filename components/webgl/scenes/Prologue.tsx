@@ -20,7 +20,7 @@ const BACKDROP: BackdropOpts = {
   rays: 30,
   center: [0.62, 0.62],
   dots: PALETTE.beigeDeep,
-  dotAmt: 0.55,
+  dotAmt: 0.4,
   dotScale: 54,
   dotDir: [0, -1],
 };
@@ -32,7 +32,6 @@ const BACKDROP: BackdropOpts = {
 const buildLayers = (oneLine: boolean): LayerSpec[] => [
   { key: "sun", z: -34, x: 0.5, y: 0.34, w: 0.62, scroll: { dy: -0.4, dz: 6, rot: 0.15 } },
   { key: "cloudA", z: -26, x: -0.62, y: 0.6, w: 0.5, tint: PALETTE.white, scroll: { dx: 0.35, dz: 4 } },
-  { key: "cloudB", z: -22, x: 0.02, y: 0.86, w: 0.34, tint: PALETTE.white, scroll: { dx: -0.25 } },
   { key: "skylineBack", z: -18, ww: 1.5, y: -1, bottom: true, scroll: { dy: -0.06, dz: 3 } },
   // tiêu đề khổng lồ (texture do Stage vẽ lại theo ngôn ngữ)
   { key: "title", z: -12, ww: 0.94, x: 0, y: oneLine ? 0.56 : 0.5, boil: 0.002, scroll: { dy: 0.28, dz: 4 } },
@@ -51,8 +50,7 @@ const buildLayers = (oneLine: boolean): LayerSpec[] => [
   },
   { key: "paperTear", z: 1, ww: 1.2, y: -1.04, bottom: true, scroll: { dz: 6 } },
   { key: "splatA", z: 4, x: -0.96, y: -0.66, w: 0.5, tint: PALETTE.ink, scroll: { dz: 9, rot: 0.5, dx: -0.2 } },
-  { key: "splatB", z: 5, x: 0.98, y: 0.88, w: 0.34, tint: PALETTE.ink, scroll: { dz: 10, rot: -0.6 } },
-  ...sparkles(7, 4, { z: [-30, -8], size: [0.05, 0.11], tint: PALETTE.white, spread: [1, 0.9], opacity: 0.9 }),
+  ...sparkles(4, 4, { z: [-30, -8], size: [0.05, 0.11], tint: PALETTE.white, spread: [1, 0.9], opacity: 0.9 }),
 ];
 
 export default function Prologue({ art }: { art: Art }) {

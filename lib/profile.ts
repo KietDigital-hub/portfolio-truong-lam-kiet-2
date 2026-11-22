@@ -28,4 +28,4 @@ export const tools = [
 ];
 
 /** Công cụ khác (không có logo riêng) - lấy từ mục kỹ năng/kinh nghiệm, hiện dạng chip ngắn gọn. */
-export const alsoTools = ["TikTok Ads", "WordPress", "Elementor", "Next.js"];
+export const alsoTools = ["TikTok Ads", "WordPress", "Elementor"];
