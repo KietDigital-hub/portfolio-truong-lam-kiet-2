@@ -9,7 +9,7 @@ import { createPortalMaterial, shared, toonGradient } from "../materials";
 import type { Metrics } from "../metrics";
 import { unitPlane } from "../ParallaxScene";
 
-const CHAPTER = 3;
+const CHAPTER = 2;
 
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 const damp = (from: number, to: number, lambda: number, dt: number) =>

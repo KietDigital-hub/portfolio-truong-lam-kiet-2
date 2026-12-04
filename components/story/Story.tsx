@@ -10,7 +10,6 @@ import { Hud } from "./Hud";
 import { Loader } from "./Loader";
 import { NoWebgl } from "./NoWebgl";
 import { ScrollDriver } from "./ScrollDriver";
-import { Tools } from "./chapters/Tools";
 import { Finale } from "./chapters/Finale";
 import { Experience } from "./chapters/Experience";
 import { Origin } from "./chapters/Origin";
@@ -71,7 +70,6 @@ export function Story() {
       <div className="pointer-events-none fixed inset-0 z-20 overflow-hidden">
         <Prologue />
         <Origin />
-        <Tools />
         <Experience />
         <Project />
       </div>

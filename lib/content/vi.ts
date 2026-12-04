@@ -11,15 +11,15 @@ export const vi: SiteContent = {
   htmlLang: "vi",
 
   meta: {
-    title: "Trương Lâm Kiệt · Sản xuất Video AI Thương mại",
+    title: "Trương Lâm Kiệt · Digital Marketing & Video AI",
     description:
-      "Trương Lâm Kiệt, sản xuất video AI thương mại và làm digital marketing tại TP. Hồ Chí Minh. Phim AI đồng nhất nhân vật, video quảng bá sản phẩm và video UGC làm bằng AI tạo sinh, dựng cảnh 3D với Claude MCP + Blender. Digital Marketing, Trường Đại học Văn Lang.",
+      "Trương Lâm Kiệt, sinh viên Digital Marketing, Trường Đại học Văn Lang, TP. Hồ Chí Minh. Thế mạnh là sản xuất video bằng AI: phim ngắn giữ đồng nhất nhân vật, video sản phẩm và video ngắn, cùng SEO và Facebook Ads cơ bản.",
   },
 
   profile: {
     name: "Trương Lâm Kiệt",
-    roleShort: "Chuyên viên Sản xuất Video AI Thương mại & Digital Marketing",
-    heroTags: ["Video AI Quảng cáo & UGC", "Tự động hóa Claude MCP + Blender", "Digital Marketing"],
+    roleShort: "Digital Marketing · Video AI",
+    heroTags: ["Digital Marketing", "Video AI", "Facebook Ads"],
     location: "TP. Hồ Chí Minh",
     dobLabel: "Ngày sinh",
     dob: "16/03/2005",
@@ -27,31 +27,31 @@ export const vi: SiteContent = {
     major: "Digital Marketing",
     education: "Digital Marketing, Trường Đại học Văn Lang (đã hoàn thành chương trình, đang chờ nhận bằng)",
     schoolYears: "2023-2026",
-    tagline: "Video AI quảng bá sản phẩm và UGC, do người biết chạy quảng cáo làm.",
+    tagline: "Digital marketing, thế mạnh là video AI.",
     heroDescription:
-      "Làm phim AI đồng nhất nhân vật, video quảng bá sản phẩm và video UGC bằng AI tạo sinh, dựng cảnh 3D với Claude MCP + Blender. Trước đó học Digital Marketing tại Văn Lang và thực tập SEO tại TinHolding.",
+      "Làm phim AI đồng nhất nhân vật, video sản phẩm và video ngắn bằng AI tạo sinh. Đã hoàn thành chương trình Digital Marketing tại Văn Lang và thực tập SEO tại TinHolding.",
   },
 
   heroStats: [
     { value: "8", label: "công cụ AI đang dùng" },
-    { value: "3", label: "nền tảng quảng cáo đã chạy" },
+    { value: "1K+", label: "người theo dõi kênh TikTok cá nhân" },
   ],
 
   metrics: [
     { value: "8", suffix: "", label: "Công cụ AI đang dùng" },
-    { value: "3", suffix: "", label: "Nền tảng quảng cáo" },
+    { value: "1K+", suffix: "", label: "Người theo dõi TikTok" },
     { value: "2026", suffix: "", label: "Thực tập SEO · TinHolding" },
     { value: "2026", suffix: "", label: "Hoàn thành chương trình · Văn Lang" },
   ],
 
   hero: {
     headline: ["Video AI sản phẩm.", "Quảng cáo UGC.", "Digital marketing."],
-    caption: ["Sản xuất video AI và digital marketing.", "Trương Lâm Kiệt."],
+    caption: ["Digital marketing và video AI.", "Trương Lâm Kiệt."],
     ctaContact: "Liên hệ",
     ctaSkills: "Xem công cụ",
     badgeTools: "công cụ AI đang dùng",
-    badgeAgents: "nền tảng quảng cáo đã chạy",
-    traits: ["Video AI", "Quảng cáo UGC", "Claude MCP", "Blender", "Chạy quảng cáo"],
+    badgeAgents: "người theo dõi kênh TikTok cá nhân",
+    traits: ["Video AI", "Quảng cáo UGC", "Facebook Ads", "Nội dung", "SEO"],
   },
 
   about: {
@@ -75,17 +75,17 @@ export const vi: SiteContent = {
       year: "2026",
       icon: "briefcase",
       title: "Thực tập sinh SEO, TinHolding",
-      blurb: "Hoàn thành kỳ thực tập tháng 9/2026.",
+      blurb: "Hoàn thành kỳ thực tập tháng 8/2026.",
       detail:
         "Thực hiện quy trình SEO On-page/Off-page, nghiên cứu từ khóa, tối ưu bài viết và quản trị nội dung website WordPress theo KPI hàng tuần.",
     },
     {
       year: "Hiện tại",
       icon: "flag",
-      title: "Sản xuất Video AI & Performance Marketing",
-      blurb: "Video quảng bá sản phẩm và video UGC.",
+      title: "Dự án cá nhân: Video AI",
+      blurb: "Phim AI, video quảng cáo và video ngắn.",
       detail:
-        "Kết hợp AI tạo sinh, tự động hóa 3D (Claude MCP + Blender) và kinh nghiệm chạy quảng cáo thực tế để sản xuất video quảng bá sản phẩm và video UGC chuyển đổi cao.",
+        "Tự làm phim AI hoạt hình và hành động giữ đồng nhất nhân vật, video quảng cáo sản phẩm và video ngắn bằng AI tạo sinh, song song tự học chạy Facebook Ads.",
     },
   ],
 
@@ -126,10 +126,10 @@ export const vi: SiteContent = {
     },
     {
       icon: "workflow",
-      title: "Agent AI & Tự động hóa",
+      title: "Content & Mạng xã hội",
       description:
-        "Claude Code và OpenClaw cho các tác vụ agent. n8n để nối ứng dụng với mô hình AI, cho các việc lặp lại như pipeline nội dung và báo cáo tự chạy.",
-      chips: ["Claude Code", "OpenClaw", "n8n", "Webhook"],
+        "Lên ý tưởng, quay dựng video ngắn theo xu hướng, thiết kế Canva, quản trị Fanpage và Content Calendar. Tự xây kênh TikTok cá nhân hơn 1.000 người theo dõi.",
+      chips: ["TikTok", "Reels", "Canva", "Content Calendar"],
     },
     {
       icon: "search",
@@ -142,14 +142,14 @@ export const vi: SiteContent = {
       icon: "megaphone",
       title: "Quảng cáo trả phí",
       description:
-        "Lên chiến dịch, nhắm đối tượng và quản lý ngân sách trên Facebook, Google và TikTok Ads, kèm thử nghiệm các phiên bản video quảng cáo với nhau.",
-      chips: ["Facebook Ads", "Google Ads", "TikTok Ads", "Quản lý ngân sách"],
+        "Facebook Ads ở mức cơ bản: chiến dịch tin nhắn, nhắm đối tượng, ngân sách và đọc số liệu trên Ads Manager. Vẫn đang học, dùng video AI để làm creative quảng cáo tốt hơn.",
+      chips: ["Facebook Ads", "Ads Manager", "Quản lý ngân sách"],
     },
   ],
 
   experience: {
     eyebrow: "Kinh nghiệm làm việc",
-    introTitle: ["Thực tập sinh SEO", "tại TinHolding,", "tháng 5 đến tháng 9/2026."],
+    introTitle: ["Thực tập sinh SEO", "tại TinHolding,", "tháng 5 đến tháng 8/2026."],
     introLead: "Kết quả được đo theo ",
     introHighlight1: "KPI hàng tuần",
     introMid: " và ",
@@ -159,7 +159,7 @@ export const vi: SiteContent = {
     role: "Thực tập sinh SEO",
     company: "TinHolding",
     companyUrl: "https://tinholdings.com/",
-    period: "05/2026 - 09/2026",
+    period: "05/2026 - 08/2026",
     status: "Đã hoàn thành",
     kpiLabel: "KPI hàng tuần",
     kpis: ["7 bài mới / tuần", "10 bài tối ưu / tuần", "100 backlink / tuần"],
@@ -294,7 +294,7 @@ export const vi: SiteContent = {
 
   sidebar: {
     statTools: "Công cụ AI",
-    statAgents: "Nền tảng quảng cáo",
+    statAgents: "Người theo dõi TikTok",
     cta: "Liên hệ",
   },
 
@@ -308,9 +308,9 @@ export const vi: SiteContent = {
     scroll: "Cuộn",
     sectionWord: "Phần",
     menuLabel: "Các phần",
-    sections: ["Giới thiệu", "Lộ trình", "Công cụ", "Kinh nghiệm", "Dự án", "Liên hệ"],
+    sections: ["Giới thiệu", "Lộ trình", "Kinh nghiệm", "Dự án", "Liên hệ"],
     prologue: {
-      role: "Chuyên viên Sản xuất Video AI Thương mại & Digital Marketing",
+      role: "Digital Marketing · Video AI",
       pourHint: "Kéo lọ mực để đi tiếp",
       pourButton: "Hoặc bấm vào đây",
     },

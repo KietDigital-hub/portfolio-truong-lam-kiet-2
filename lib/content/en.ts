@@ -12,15 +12,15 @@ export const en = {
   htmlLang: "en",
 
   meta: {
-    title: "Truong Lam Kiet · AI Commercial Video Creator",
+    title: "Truong Lam Kiet · Digital Marketing & AI Video",
     description:
-      "Truong Lam Kiet, AI commercial video creator and digital marketer in Ho Chi Minh City. AI films with consistent characters, AI product videos and UGC ads made with generative AI and a Claude MCP + Blender 3D workflow. Digital Marketing, Van Lang University.",
+      "Truong Lam Kiet, Digital Marketing student at Van Lang University in Ho Chi Minh City. Strongest skill: video with AI - short films with consistent characters, product videos and short-form video - plus SEO and basic Facebook Ads.",
   },
 
   profile: {
     name: "Truong Lam Kiet",
-    roleShort: "AI Commercial Video Creator & Digital Marketer",
-    heroTags: ["AI Product & UGC Video", "Claude MCP + Blender Workflow", "Digital Marketing"],
+    roleShort: "Digital Marketing · AI Video",
+    heroTags: ["Digital Marketing", "AI Video", "Facebook Ads"],
     location: "Ho Chi Minh City",
     dobLabel: "Date of birth",
     dob: "16 March 2005",
@@ -28,31 +28,31 @@ export const en = {
     major: "Digital Marketing",
     education: "Digital Marketing, Van Lang University (program completed, diploma pending)",
     schoolYears: "2023-2026",
-    tagline: "AI product videos and UGC ads, made by someone who also runs the ads.",
+    tagline: "Digital marketing, with AI video as my strongest skill.",
     heroDescription:
-      "I make AI films with consistent characters, commercial product videos and UGC-style ads with generative AI and a Claude MCP + Blender 3D workflow. Before that: a Digital Marketing program at Van Lang and an SEO internship at TinHolding.",
+      "I make AI films with consistent characters, product videos and short-form video with generative AI. I completed the Digital Marketing program at Van Lang and did an SEO internship at TinHolding.",
   },
 
   heroStats: [
     { value: "8", label: "AI tools in my workflow" },
-    { value: "3", label: "ad platforms I've run" },
+    { value: "1K+", label: "TikTok followers, own channel" },
   ],
 
   metrics: [
     { value: "8", suffix: "", label: "AI tools in use" },
-    { value: "3", suffix: "", label: "Ad platforms" },
+    { value: "1K+", suffix: "", label: "TikTok followers" },
     { value: "2026", suffix: "", label: "SEO internship · TinHolding" },
     { value: "2026", suffix: "", label: "Program completed · Van Lang" },
   ],
 
   hero: {
     headline: ["AI product video.", "UGC ads.", "Digital marketing."],
-    caption: ["AI video creator and digital marketer.", "Truong Lam Kiet."],
+    caption: ["Digital marketing and AI video.", "Truong Lam Kiet."],
     ctaContact: "Get in touch",
     ctaSkills: "See my tools",
     badgeTools: "AI tools in my workflow",
-    badgeAgents: "ad platforms I've run",
-    traits: ["AI video", "UGC ads", "Claude MCP", "Blender", "Paid ads"],
+    badgeAgents: "TikTok followers, own channel",
+    traits: ["AI video", "UGC ads", "Facebook Ads", "Content", "SEO"],
   },
 
   about: {
@@ -76,17 +76,17 @@ export const en = {
       year: "2026",
       icon: "briefcase",
       title: "SEO Intern, TinHolding",
-      blurb: "Internship completed in September 2026.",
+      blurb: "Internship completed in August 2026.",
       detail:
         "Executed on-page/off-page SEO workflows, keyword research, content optimization, and WordPress site management under weekly KPIs.",
     },
     {
       year: "Now",
       icon: "flag",
-      title: "AI Video & Performance Marketing",
-      blurb: "Commercial product videos and UGC ads.",
+      title: "Personal projects: AI Video",
+      blurb: "AI films, ad videos and short-form video.",
       detail:
-        "Combining generative AI, 3D automation (Claude MCP + Blender), and practical ad testing to produce commercial product videos and high-converting UGC content.",
+        "Making AI animated and action films with consistent characters, product ad videos and short-form video with generative AI, while teaching myself to run Facebook Ads.",
     },
   ],
 
@@ -123,10 +123,10 @@ export const en = {
     },
     {
       icon: "workflow",
-      title: "AI Agents & Automation",
+      title: "Content & Social",
       description:
-        "Claude Code and OpenClaw for agent tasks. n8n to connect apps and AI models so repeat work like content pipelines and reports runs on its own.",
-      chips: ["Claude Code", "OpenClaw", "n8n", "Webhooks"],
+        "Short-form video ideas, filming and editing to trends, Canva design, fanpage management and content calendars. Grew my own TikTok channel past 1,000 followers.",
+      chips: ["TikTok", "Reels", "Canva", "Content calendar"],
     },
     {
       icon: "search",
@@ -139,14 +139,14 @@ export const en = {
       icon: "megaphone",
       title: "Paid Ads",
       description:
-        "Campaign setup, audience targeting and budget management on Facebook, Google and TikTok Ads, plus testing video ad versions against each other.",
-      chips: ["Facebook Ads", "Google Ads", "TikTok Ads", "Budgeting"],
+        "Facebook Ads at a basic level: messaging campaigns, audience targeting, budget and reading results in Ads Manager. Still learning, using AI video to make better ad creatives.",
+      chips: ["Facebook Ads", "Ads Manager", "Budgeting"],
     },
   ],
 
   experience: {
     eyebrow: "Work experience",
-    introTitle: ["SEO Intern", "at TinHolding,", "May to September 2026."],
+    introTitle: ["SEO Intern", "at TinHolding,", "May to August 2026."],
     introLead: "Deliverables tracked against ",
     introHighlight1: "weekly KPIs",
     introMid: " and ",
@@ -156,7 +156,7 @@ export const en = {
     role: "SEO Intern",
     company: "TinHolding",
     companyUrl: "https://tinholdings.com/",
-    period: "May 2026 - Sep 2026",
+    period: "May 2026 - Aug 2026",
     status: "Completed",
     kpiLabel: "Weekly KPIs",
     kpis: ["7 new articles / week", "10 optimized articles / week", "100 backlinks / week"],
@@ -296,7 +296,7 @@ export const en = {
 
   sidebar: {
     statTools: "AI Tools",
-    statAgents: "Ad platforms",
+    statAgents: "TikTok followers",
     cta: "Get in touch",
   },
 
@@ -311,9 +311,9 @@ export const en = {
     scroll: "Scroll",
     sectionWord: "Section",
     menuLabel: "Sections",
-    sections: ["About", "Background", "Tools", "Experience", "Projects", "Contact"],
+    sections: ["About", "Background", "Experience", "Projects", "Contact"],
     prologue: {
-      role: "AI Commercial Video Creator & Digital Marketer",
+      role: "Digital Marketing · AI Video",
       pourHint: "Drag the ink bottle to continue",
       pourButton: "Or tap here",
     },

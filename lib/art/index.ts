@@ -1,6 +1,4 @@
 import { CanvasTexture, SRGBColorSpace, Texture } from "three";
-import { tools } from "@/lib/profile";
-import { COLORS } from "./rough";
 import {
   drawBrush,
   drawBurst,
@@ -11,7 +9,6 @@ import {
   drawSparkle,
   drawSkyline,
   drawSplat,
-  drawSticker,
   drawSun,
   drawTitle,
 } from "./draw";
@@ -24,10 +21,6 @@ export type Art = {
   tex: Record<string, Texture>;
   /** width / height của từng texture (dùng để dựng đúng tỉ lệ mặt phẳng) */
   aspect: Record<string, number>;
-  /** key các sticker công cụ, đúng thứ tự trong lib/profile.ts */
-  stickerKeys: string[];
-  /** tên hiển thị tương ứng */
-  stickerNames: string[];
 };
 
 const DISPLAY_FALLBACK = "Impact, 'Arial Black', sans-serif";
@@ -66,11 +59,7 @@ function fromCanvas(canvas: HTMLCanvasElement): Texture {
 
 export async function createArt(): Promise<Art> {
   const family = displayFont();
-  const [images] = await Promise.all([
-    Promise.all([loadImage("/images/portrait-cutout.png"), ...tools.map((t) => loadImage(t.image))]),
-    ensureFonts(family),
-  ]);
-  const [portrait, ...logos] = images;
+  const [portrait] = await Promise.all([loadImage("/images/portrait-cutout.png"), ensureFonts(family)]);
 
   const tex: Record<string, Texture> = {};
   const aspect: Record<string, number> = {};
@@ -106,17 +95,7 @@ export async function createArt(): Promise<Art> {
   tex.portrait = p;
   aspect.portrait = portrait.naturalWidth / portrait.naturalHeight;
 
-  const accents = [COLORS.red, COLORS.ink];
-  const stickerKeys: string[] = [];
-  const stickerNames: string[] = [];
-  tools.forEach((tool, i) => {
-    const key = `sticker${i}`;
-    addCanvas(key, drawSticker(logos[i], tool.name, family, accents[i % accents.length]));
-    stickerKeys.push(key);
-    stickerNames.push(tool.name);
-  });
-
-  return { tex, aspect, stickerKeys, stickerNames };
+  return { tex, aspect };
 }
 
 /** Tiêu đề khổng lồ - vẽ lại mỗi khi đổi ngôn ngữ (chữ có dấu khác nhau) */

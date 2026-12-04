@@ -1,5 +1,5 @@
 /**
- * Nội dung 2 bản CV (VI + EN). Nguồn: CV thật của Kiệt (bản PDF cũ) + bổ sung NGÀY SINH.
+ * Nội dung 2 bản CV (VI + EN). Nguồn: CV thật của Kiệt + các xác nhận của Kiệt.
  * KHÔNG bịa thêm số liệu, dự án hay kỹ năng mới - bản EN là dịch sát bản VI.
  * Chỉ dùng gạch ngắn "-".
  */
@@ -8,11 +8,12 @@ const vi = {
   lang: "vi",
   file: "CV-Truong-Lam-Kiet-VI",
   name: ["TRƯƠNG", "LÂM KIỆT"],
-  role: "DIGITAL MARKETING",
+  role: ["DIGITAL MARKETING", "VIDEO AI"],
   contactTitle: "LIÊN HỆ",
   contact: [
     { label: "Mail", value: "kiettruong086@gmail.com" },
-    { label: "Web", value: "portfolio-truong-lam-kiet.vercel.app" },
+    { label: "Web", value: "portfolio-truong-lam-kiet-2.vercel.app" },
+    { label: "Be", value: "behance.net/kietdigital" },
     { label: "In", value: "linkedin.com/in/kietdigital" },
     { label: "Ngày sinh", value: "16/03/2005" },
     { label: "Nơi ở", value: "TP. Hồ Chí Minh" },
@@ -20,85 +21,79 @@ const vi = {
   skillsTitle: "KỸ NĂNG",
   skills: [
     {
-      title: "SEO",
-      text: "Viết content chuẩn SEO, research từ khoá, tối ưu on-page (thẻ meta, internal link), đi backlink và quản trị WordPress.",
+      title: "Video AI",
+      text: "Phim ngắn giữ đồng nhất nhân vật, video sản phẩm, video ngắn cho mạng xã hội.",
     },
     {
-      title: "GEO",
-      text: "Đang tìm hiểu cách tối ưu nội dung để được ChatGPT, Google AI Overviews và Perplexity trích dẫn.",
+      title: "Quảng cáo Facebook (cơ bản)",
+      text: "Chiến dịch tin nhắn, nhắm đối tượng, quản lý ngân sách, đọc số liệu trên Ads Manager.",
     },
     {
-      title: "AI & Automation",
-      text: "ChatGPT, Claude và Claude Code cho nội dung; Magnific để phóng to, làm nét ảnh; Seedance tạo video; n8n dựng workflow tự động.",
+      title: "Nội dung & mạng xã hội",
+      text: "Lên ý tưởng, quay dựng video ngắn, thiết kế Canva, quản trị Fanpage.",
     },
     {
-      title: "Thiết kế & phát triển web",
-      text: "WordPress, Elementor, UI/UX, Landing Page chuyển đổi, tích hợp giỏ hàng, thanh toán và chatbot.",
+      title: "SEO & WordPress",
+      text: "Viết bài chuẩn SEO, nghiên cứu từ khoá, tối ưu on-page, dựng trang bằng Elementor.",
     },
     {
-      title: "Digital Advertising",
-      text: "Chạy Facebook, Google và TikTok Ads ở mức cơ bản: lên chiến dịch, quản lý ngân sách.",
-    },
-    {
-      title: "Content & Design",
-      text: "Thiết kế bằng Canva, dựng video bằng CapCut, quản trị Fanpage và Content Calendar.",
+      title: "Công cụ",
+      text: "Seedance, Magnific, CapCut, ChatGPT, Claude, Canva, Ads Manager, WordPress.",
     },
   ],
   langTitle: "NGÔN NGỮ",
-  langText: "Tiếng Việt: bản ngữ. Tiếng Anh: giao tiếp cơ bản.",
+  langText: "Tiếng Anh: giao tiếp cơ bản.",
   sections: {
-    objective: "MỤC TIÊU NGHỀ NGHIỆP",
+    objective: "GIỚI THIỆU",
     experience: "KINH NGHIỆM LÀM VIỆC",
-    projects: "DỰ ÁN & HOẠT ĐỘNG HỌC TẬP",
+    projects: "DỰ ÁN",
     education: "HỌC VẤN",
-    achievements: "THÀNH TỰU",
+    achievements: "HOẠT ĐỘNG KHÁC",
   },
   objective: [
     {
-      lead: "Sinh viên năm cuối ngành Digital Marketing",
-      text: ", đã hoàn thành 3 tháng thực tập SEO tại TIN Holdings.",
-    },
-    {
-      lead: "Ngắn hạn:",
-      text: " Ứng tuyển vị trí SEO/Digital Marketing để trực tiếp vận hành chiến dịch và ứng dụng AI vào quy trình nội dung.",
-    },
-    {
-      lead: "Dài hạn:",
-      text: " Trở thành Digital Marketer triển khai được đầu-cuối: SEO, quảng cáo đa kênh và thương mại điện tử.",
+      lead: "Sinh viên Digital Marketing, Đại học Văn Lang",
+      text: " (hoàn thành chương trình năm 2026), đã thực tập SEO 3 tháng tại TIN Holdings. Thế mạnh là sản xuất video bằng AI: phim ngắn giữ đồng nhất nhân vật, video sản phẩm và video ngắn cho mạng xã hội. Mong muốn làm Digital Marketing hoặc sản xuất nội dung quảng cáo, vừa làm creative vừa học tối ưu quảng cáo theo số liệu.",
     },
   ],
   experience: [
     {
       title: "Thực tập sinh SEO",
-      date: "22/5/2026 - 22/8/2026",
-      sub: "Công ty TIN Holdings, TP. Hồ Chí Minh (tinholdings.com)",
+      date: "05/2026 - 08/2026",
+      sub: "Công ty TIN Holdings, TP. Hồ Chí Minh",
       points: [
-        "Viết và đăng bài chuẩn SEO 1.000-1.200 chữ/bài kèm 3-7 hình tự thiết kế theo quy chuẩn thương hiệu.",
-        "Research từ khoá, lên outline và phân loại nội dung theo cấp để xây cấu trúc website.",
+        "Viết và đăng bài chuẩn SEO 1.000-1.200 chữ, tự thiết kế 3-7 hình mỗi bài theo nhận diện thương hiệu.",
         "Tối ưu bài cũ: bổ sung nội dung, chỉnh thẻ meta, xây liên kết nội bộ, xử lý bài trùng từ khoá.",
-        "Đi backlink offpage: profile chuẩn NAP, forum, blog 2.0, Google Site cho hệ thống website vệ tinh.",
-        "Thiết kế lại giao diện website trên WordPress, xử lý lỗi hiển thị và kiểm tra bản mobile.",
+        "Thiết kế lại giao diện website trên WordPress, sửa lỗi hiển thị và kiểm tra bản mobile.",
       ],
-      kpi: "Chỉ tiêu mỗi tuần: 7 bài mới, 10 bài tối ưu và 100 backlink",
+      kpi: "Đạt chỉ tiêu tuần: 7 bài mới, 10 bài tối ưu, 100 backlink",
     },
   ],
   projects: [
     {
-      title: "Đề án Marketing Kỹ thuật số (vai trò Leader)",
-      date: "10/2025 - 3/2026",
+      title: "Phim AI hoạt hình và hành động (cá nhân)",
+      date: "2026 - nay",
       points: [
-        "Lập kế hoạch tổng thể, phân chia công việc và theo dõi tiến độ nhóm.",
-        "Thiết kế, tối ưu Landing Page phục vụ quảng cáo chuyển đổi (UX/UI).",
-        "Thiết lập và tối ưu ngân sách trên Facebook Ads, Google Ads, TikTok Ads; viết content đa kênh.",
+        "Tự viết kịch bản, thiết kế nhân vật, tạo cảnh bằng AI và dựng phim.",
+        "Giữ nhân vật đồng nhất qua các cảnh bằng bảng nhân vật tham chiếu.",
+        "Xem phim tại behance.net/kietdigital.",
       ],
     },
     {
-      title: "Phát triển Website Căn bản (vai trò Leader)",
-      date: "10/2025 - 4/2026",
+      title: "Đề án Marketing Kỹ thuật số (Trưởng nhóm)",
+      date: "10/2025 - 03/2026",
       points: [
-        "Quản trị hosting, tên miền, cài đặt và cấu hình WordPress.",
-        "Thiết kế UI/UX theo phong cách thương mại điện tử; tích hợp giỏ hàng, thanh toán, quản lý đơn hàng.",
-        "Tích hợp chatbot hỗ trợ khách 24/7; xây bài viết chuẩn SEO và kiểm soát lỗi kỹ thuật.",
+        "Lập kế hoạch, chia việc và theo dõi tiến độ nhóm.",
+        "Làm landing page và viết nội dung đa kênh.",
+        "Thiết lập và chạy Facebook Ads chiến dịch tin nhắn.",
+      ],
+    },
+    {
+      title: "Website bán hàng WordPress (Trưởng nhóm)",
+      date: "10/2025 - 04/2026",
+      points: [
+        "Cài đặt hosting, tên miền và WordPress; tích hợp giỏ hàng, thanh toán, chatbot.",
+        "Viết bài chuẩn SEO và sửa lỗi kỹ thuật cho website.",
       ],
     },
   ],
@@ -111,12 +106,8 @@ const vi = {
   ],
   achievements: [
     {
-      lead: "Xây dựng kênh TikTok cá nhân đạt hơn 1.000 người theo dõi:",
-      text: " tự lên ý tưởng, quay dựng và tối ưu nội dung theo xu hướng, hiểu cách thuật toán phân phối video ngắn.",
-    },
-    {
-      lead: "Tự làm sản phẩm bằng AI:",
-      text: " dựng website portfolio cá nhân và thực hiện một video meme hoàn toàn bằng công cụ AI, từ kịch bản đến hậu kỳ.",
+      lead: "Kênh TikTok cá nhân hơn 1.000 người theo dõi:",
+      text: " tự lên ý tưởng, quay và dựng video.",
     },
   ],
 };
@@ -125,11 +116,12 @@ const en = {
   lang: "en",
   file: "CV-Truong-Lam-Kiet-EN",
   name: ["TRUONG", "LAM KIET"],
-  role: "DIGITAL MARKETING",
+  role: ["DIGITAL MARKETING", "AI VIDEO"],
   contactTitle: "CONTACT",
   contact: [
     { label: "Mail", value: "kiettruong086@gmail.com" },
-    { label: "Web", value: "portfolio-truong-lam-kiet.vercel.app" },
+    { label: "Web", value: "portfolio-truong-lam-kiet-2.vercel.app" },
+    { label: "Be", value: "behance.net/kietdigital" },
     { label: "In", value: "linkedin.com/in/kietdigital" },
     { label: "Born", value: "16 March 2005" },
     { label: "Based in", value: "Ho Chi Minh City" },
@@ -137,85 +129,79 @@ const en = {
   skillsTitle: "SKILLS",
   skills: [
     {
-      title: "SEO",
-      text: "SEO copywriting, keyword research, on-page optimisation (meta tags, internal links), backlink building and WordPress admin.",
+      title: "AI Video",
+      text: "Short films with consistent characters, product videos, short-form video for social media.",
     },
     {
-      title: "GEO",
-      text: "Learning how to optimise content so it gets cited by ChatGPT, Google AI Overviews and Perplexity.",
+      title: "Facebook Ads (basic)",
+      text: "Messaging campaigns, audience targeting, budget management, reading results in Ads Manager.",
     },
     {
-      title: "AI & Automation",
-      text: "ChatGPT, Claude and Claude Code for content; Magnific for upscaling and sharpening images; Seedance for video; n8n for automated workflows.",
+      title: "Content & Social",
+      text: "Short-form video ideas, filming and editing, Canva design, fanpage management.",
     },
     {
-      title: "Web design & development",
-      text: "WordPress, Elementor, UI/UX, conversion landing pages, cart, checkout and chatbot integration.",
+      title: "SEO & WordPress",
+      text: "SEO copywriting, keyword research, on-page optimisation, page building with Elementor.",
     },
     {
-      title: "Digital Advertising",
-      text: "Running Facebook, Google and TikTok Ads at a working level: campaign setup and budget management.",
-    },
-    {
-      title: "Content & Design",
-      text: "Design in Canva, video editing in CapCut, fanpage management and content calendars.",
+      title: "Tools",
+      text: "Seedance, Magnific, CapCut, ChatGPT, Claude, Canva, Ads Manager, WordPress.",
     },
   ],
   langTitle: "LANGUAGES",
   langText: "Vietnamese: native. English: conversational.",
   sections: {
-    objective: "CAREER OBJECTIVE",
+    objective: "PROFILE",
     experience: "WORK EXPERIENCE",
-    projects: "PROJECTS & ACADEMIC WORK",
+    projects: "PROJECTS",
     education: "EDUCATION",
-    achievements: "ACHIEVEMENTS",
+    achievements: "OTHER ACTIVITIES",
   },
   objective: [
     {
-      lead: "Final-year Digital Marketing student",
-      text: " who has completed a 3-month SEO internship at TIN Holdings.",
-    },
-    {
-      lead: "Short term:",
-      text: " Looking for an SEO/Digital Marketing role to run campaigns hands-on and apply AI to the content workflow.",
-    },
-    {
-      lead: "Long term:",
-      text: " Become a Digital Marketer who can deliver end to end: SEO, multi-channel advertising and e-commerce.",
+      lead: "Digital Marketing student, Van Lang University",
+      text: " (program completed in 2026), with a 3-month SEO internship at TIN Holdings. My strongest skill is producing video with AI: short films with consistent characters, product videos and short-form video for social media. Looking for a Digital Marketing or ad content role where I make the creative and learn to optimise ads from the data.",
     },
   ],
   experience: [
     {
       title: "SEO Intern",
-      date: "22 May 2026 - 22 Aug 2026",
-      sub: "TIN Holdings, Ho Chi Minh City (tinholdings.com)",
+      date: "05/2026 - 08/2026",
+      sub: "TIN Holdings, Ho Chi Minh City",
       points: [
-        "Wrote and published SEO articles of 1,000-1,200 words each, with 3-7 self-designed images following brand guidelines.",
-        "Ran keyword research, built outlines and mapped content into tiers to shape the site structure.",
-        "Optimised older articles: expanded content, rewrote meta tags, built internal links and resolved keyword cannibalisation.",
-        "Built offpage backlinks: NAP-consistent profiles, forums, blog 2.0 and Google Sites across the satellite site network.",
-        "Redesigned the website interface on WordPress, fixed display bugs and tested the mobile build.",
+        "Wrote and published SEO articles of 1,000-1,200 words, designing 3-7 images per article to brand guidelines.",
+        "Optimised older articles: expanded content, rewrote meta tags, built internal links, resolved keyword cannibalisation.",
+        "Redesigned the website interface on WordPress, fixed display bugs and tested the mobile version.",
       ],
-      kpi: "Weekly targets: 7 new articles, 10 optimised articles and 100 backlinks",
+      kpi: "Met weekly targets: 7 new articles, 10 optimised articles, 100 backlinks",
     },
   ],
   projects: [
     {
-      title: "Digital Marketing Project (Leader)",
-      date: "10/2025 - 3/2026",
+      title: "AI animated and action films (personal)",
+      date: "2026 - now",
       points: [
-        "Built the overall plan, split the workload and tracked the team's progress.",
-        "Designed and optimised a landing page for conversion advertising (UX/UI).",
-        "Set up and optimised budgets on Facebook Ads, Google Ads and TikTok Ads; wrote multi-channel content.",
+        "Wrote the scripts, designed the characters, generated the shots with AI and edited the films.",
+        "Kept characters consistent across shots using reference character sheets.",
+        "Watch at behance.net/kietdigital.",
       ],
     },
     {
-      title: "Website Development Fundamentals (Leader)",
-      date: "10/2025 - 4/2026",
+      title: "Digital Marketing Project (Team Leader)",
+      date: "10/2025 - 03/2026",
       points: [
-        "Managed hosting and domain, installed and configured WordPress.",
-        "Designed e-commerce style UI/UX; integrated cart, checkout and order management.",
-        "Integrated a 24/7 support chatbot; produced SEO articles and handled technical errors.",
+        "Planned the project, split the work and tracked the team's progress.",
+        "Built a landing page and wrote multi-channel content.",
+        "Set up and ran a Facebook Ads messaging campaign.",
+      ],
+    },
+    {
+      title: "WordPress E-commerce Website (Team Leader)",
+      date: "10/2025 - 04/2026",
+      points: [
+        "Set up hosting, domain and WordPress; integrated cart, checkout and a chatbot.",
+        "Wrote SEO articles and fixed technical issues on the site.",
       ],
     },
   ],
@@ -228,12 +214,8 @@ const en = {
   ],
   achievements: [
     {
-      lead: "Grew a personal TikTok channel past 1,000 followers:",
-      text: " developed the ideas, filmed and edited, optimised to trends and learned how the short-video distribution algorithm works.",
-    },
-    {
-      lead: "Shipped my own products with AI:",
-      text: " built this personal portfolio website and produced a meme video entirely with AI tools, from script to post-production.",
+      lead: "Personal TikTok channel with 1,000+ followers:",
+      text: " came up with the ideas, filmed and edited the videos.",
     },
   ],
 };

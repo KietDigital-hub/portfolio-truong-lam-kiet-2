@@ -48,12 +48,12 @@ export function Experience() {
   const e = t.experience;
   const x = t.story.experience;
   const openExperience = useStory((s) => s.openExperience);
-  const ref = useChapterTimeline(3, build);
+  const ref = useChapterTimeline(2, build);
 
   return (
     <div ref={ref} className="chapter-ov">
       <div className="e-role absolute left-4 top-[4.8rem] w-[min(92vw,600px)] sm:left-[5vw] sm:top-[20vh] sm:w-[44vw]">
-        <span className="cm-kicker">{t.story.sections[3]}</span>
+        <span className="cm-kicker">{t.story.sections[2]}</span>
         <h2 className="cm-title mt-4 text-[clamp(2.6rem,6.4vw,6rem)] leading-[0.95] text-comic-ink">{e.role}</h2>
         <a
           href={e.companyUrl}

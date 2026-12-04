@@ -204,7 +204,7 @@ function buildHtml(d, photoUrl) {
   <aside class="left">
     <div class="photo"><img src="${photoUrl}" alt=""></div>
     <div class="name">${d.name.map(esc).join("<br>")}</div>
-    <div class="role">${esc(d.role)}</div>
+    <div class="role">${[].concat(d.role).map(esc).join("<br>")}</div>
 
     <div class="lsec">${esc(d.contactTitle)}</div>
     ${contactRows}

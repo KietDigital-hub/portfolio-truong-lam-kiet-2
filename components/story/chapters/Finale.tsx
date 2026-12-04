@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { ArrowUp, ArrowUpRight, Download, Mail, MessageCircle, Phone } from "lucide-react";
 import { gsap } from "@/lib/gsap";
-import { CHAPTERS } from "@/lib/chapters";
+import { CHAPTERS, LAST } from "@/lib/chapters";
 import { LANGS, dictionaries, useT, type Lang } from "@/lib/i18n";
 import { contact } from "@/lib/profile";
 import { linkBio, socials } from "@/lib/socials";
@@ -48,9 +48,9 @@ export function Finale({ plain = false }: { plain?: boolean }) {
 
   return (
     <section
-      id="ch-5"
+      id={`ch-${LAST}`}
       className="relative"
-      style={{ minHeight: plain ? undefined : `${CHAPTERS[5].vh}vh` }}
+      style={{ minHeight: plain ? undefined : `${CHAPTERS[LAST].vh}vh` }}
     >
       <div
         ref={inner}
@@ -59,7 +59,7 @@ export function Finale({ plain = false }: { plain?: boolean }) {
       >
         {/* ---- Tiêu đề ---- */}
         <header className="max-w-3xl">
-          <span className="cm-kicker">{t.story.sections[5]}</span>
+          <span className="cm-kicker">{t.story.sections[LAST]}</span>
           <h2 className="cm-title mt-5 text-[clamp(3rem,9vw,8rem)] leading-[0.92]">
             {f.title}
             <br />

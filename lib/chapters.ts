@@ -31,7 +31,6 @@ export type ChapterDef = {
 export const CHAPTERS: ChapterDef[] = [
   { id: "about", vh: 260, out: { kind: T.INK, origin: [0.8, 0.22] } },
   { id: "goals", vh: 340, out: { kind: T.GLITCH } },
-  { id: "tools", vh: 240, out: { kind: T.LIQUID, dir: [0, -1] } },
   { id: "experience", vh: 240, out: { kind: T.PORTAL, origin: [0.72, 0.5] } },
   { id: "projects", vh: 400, out: { kind: T.LIQUID, dir: [1, 0.35] } },
   { id: "contact", vh: 240 },

@@ -37,7 +37,7 @@ export function Project() {
   const f = t.aiFilm;
   const p = t.aiProject;
   const w = t.workflow;
-  const ref = useChapterTimeline(4, build);
+  const ref = useChapterTimeline(3, build);
 
   return (
     <div ref={ref} className="chapter-ov grid place-items-center px-3 pt-16">
