@@ -14,13 +14,13 @@ export const en = {
   meta: {
     title: "Truong Lam Kiet · Digital Marketing & AI Video",
     description:
-      "Truong Lam Kiet, Digital Marketing student at Van Lang University in Ho Chi Minh City. Strongest skill: video with AI - short films with consistent characters, product videos and short-form video - plus SEO and basic Facebook Ads.",
+      "Truong Lam Kiet, completed the Digital Marketing program at Van Lang University in Ho Chi Minh City. Strongest skill: video with AI - an AI product film, short films with consistent characters and short-form video - plus SEO content.",
   },
 
   profile: {
     name: "Truong Lam Kiet",
     roleShort: "Digital Marketing · AI Video",
-    heroTags: ["Digital Marketing", "AI Video", "Facebook Ads"],
+    heroTags: ["Digital Marketing", "AI Video", "SEO"],
     location: "Ho Chi Minh City",
     dobLabel: "Date of birth",
     dob: "16 March 2005",
@@ -52,7 +52,7 @@ export const en = {
     ctaSkills: "See my tools",
     badgeTools: "AI tools in my workflow",
     badgeAgents: "TikTok followers, own channel",
-    traits: ["AI video", "Short-form video", "Facebook Ads", "Content", "SEO"],
+    traits: ["AI video", "Short-form video", "Content", "SEO"],
   },
 
   about: {
@@ -86,7 +86,7 @@ export const en = {
       title: "Personal projects: AI Video",
       blurb: "AI films, ad videos and short-form video.",
       detail:
-        "Making AI animated and action films with consistent characters, product ad videos and short-form video with generative AI, while teaching myself to run Facebook Ads.",
+        "Making the AI product film LE SECRET and short-form video with generative AI, while teaching myself Facebook Ads.",
     },
   ],
 

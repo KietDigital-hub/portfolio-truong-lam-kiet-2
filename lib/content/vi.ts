@@ -13,13 +13,13 @@ export const vi: SiteContent = {
   meta: {
     title: "Trương Lâm Kiệt · Digital Marketing & Video AI",
     description:
-      "Trương Lâm Kiệt, sinh viên Digital Marketing, Trường Đại học Văn Lang, TP. Hồ Chí Minh. Thế mạnh là sản xuất video bằng AI: phim ngắn giữ đồng nhất nhân vật, video sản phẩm và video ngắn, cùng SEO và Facebook Ads cơ bản.",
+      "Trương Lâm Kiệt, hoàn thành chương trình Digital Marketing, Trường Đại học Văn Lang, TP. Hồ Chí Minh. Thế mạnh là sản xuất video bằng AI: phim AI sản phẩm, phim ngắn giữ đồng nhất nhân vật và video ngắn, cùng nội dung SEO.",
   },
 
   profile: {
     name: "Trương Lâm Kiệt",
     roleShort: "Digital Marketing · Video AI",
-    heroTags: ["Digital Marketing", "Video AI", "Facebook Ads"],
+    heroTags: ["Digital Marketing", "Video AI", "SEO"],
     location: "TP. Hồ Chí Minh",
     dobLabel: "Ngày sinh",
     dob: "16/03/2005",
@@ -51,7 +51,7 @@ export const vi: SiteContent = {
     ctaSkills: "Xem công cụ",
     badgeTools: "công cụ AI đang dùng",
     badgeAgents: "người theo dõi kênh TikTok cá nhân",
-    traits: ["Video AI", "Video ngắn", "Facebook Ads", "Nội dung", "SEO"],
+    traits: ["Video AI", "Video ngắn", "Nội dung", "SEO"],
   },
 
   about: {
@@ -85,7 +85,7 @@ export const vi: SiteContent = {
       title: "Dự án cá nhân: Video AI",
       blurb: "Phim AI, video quảng cáo và video ngắn.",
       detail:
-        "Tự làm phim AI hoạt hình và hành động giữ đồng nhất nhân vật, video quảng cáo sản phẩm và video ngắn bằng AI tạo sinh, song song tự học chạy Facebook Ads.",
+        "Làm phim AI sản phẩm LE SECRET và video ngắn bằng AI tạo sinh, song song tự học Facebook Ads.",
     },
   ],
 
