@@ -30,7 +30,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Truong Lam Kiet · AI Commercial Video Creator",
   description:
-    "Truong Lam Kiet, AI commercial video creator and digital marketer in Ho Chi Minh City. AI films with consistent characters, AI product videos and UGC ads made with generative AI and a Claude MCP + Blender 3D workflow. Digital Marketing, Van Lang University.",
+    "Truong Lam Kiet, digital marketer in Ho Chi Minh City with AI video as the strongest skill: AI films with consistent characters and AI product videos made with generative AI, plus SEO and basic Facebook Ads. Digital Marketing, Van Lang University.",
 };
 
 export const viewport: Viewport = {

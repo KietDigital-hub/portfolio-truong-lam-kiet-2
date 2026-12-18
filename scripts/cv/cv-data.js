@@ -38,7 +38,7 @@ const vi = {
     },
     {
       title: "Công cụ",
-      text: "Seedance, Magnific, CapCut, ChatGPT, Claude, Canva, Ads Manager, WordPress.",
+      text: "Gemini, Seedance, Magnific, CapCut, ChatGPT, Claude, Canva, Ads Manager, WordPress.",
     },
   ],
   langTitle: "NGÔN NGỮ",
@@ -52,8 +52,8 @@ const vi = {
   },
   objective: [
     {
-      lead: "Sinh viên Digital Marketing, Đại học Văn Lang",
-      text: " (hoàn thành chương trình năm 2026), đã thực tập SEO 3 tháng tại TIN Holdings. Thế mạnh là sản xuất video bằng AI: phim ngắn giữ đồng nhất nhân vật, video sản phẩm và video ngắn cho mạng xã hội. Mong muốn làm Digital Marketing hoặc sản xuất nội dung quảng cáo, vừa làm creative vừa học tối ưu quảng cáo theo số liệu.",
+      lead: "Hoàn thành chương trình Digital Marketing, Đại học Văn Lang (2026),",
+      text: " đã thực tập SEO 3 tháng tại TIN Holdings. Thế mạnh là sản xuất video bằng AI: phim ngắn giữ đồng nhất nhân vật, video sản phẩm và video ngắn cho mạng xã hội. Mong muốn làm Digital Marketing hoặc sản xuất nội dung quảng cáo, vừa làm creative vừa học tối ưu quảng cáo theo số liệu.",
     },
   ],
   experience: [
@@ -71,12 +71,12 @@ const vi = {
   ],
   projects: [
     {
-      title: "Phim AI hoạt hình và hành động (cá nhân)",
-      date: "2026 - nay",
+      title: "LE SECRET - phim AI sản phẩm (cá nhân)",
+      date: "2026",
       points: [
-        "Tự viết kịch bản, thiết kế nhân vật, tạo cảnh bằng AI và dựng phim.",
-        "Giữ nhân vật đồng nhất qua các cảnh bằng bảng nhân vật tham chiếu.",
-        "Xem phim tại behance.net/kietdigital.",
+        "Phim ngắn cho chiếc quạt kẹp mini bán trên Shopee: làm bảng nhân vật, bối cảnh và storyboard 12 cảnh.",
+        "Giữ nhân vật chính đồng nhất qua các cảnh; tạo khung đầu và cuối cho từng cảnh, sinh clip bằng Seedance, upscale bằng Magnific.",
+        "Xem phim và quy trình tại behance.net/kietdigital.",
       ],
     },
     {
@@ -85,7 +85,7 @@ const vi = {
       points: [
         "Lập kế hoạch, chia việc và theo dõi tiến độ nhóm.",
         "Làm landing page và viết nội dung đa kênh.",
-        "Thiết lập và chạy Facebook Ads chiến dịch tin nhắn.",
+        "Thiết lập chiến dịch Facebook Ads tin nhắn trong khuôn khổ đề án học phần.",
       ],
     },
     {
@@ -146,11 +146,11 @@ const en = {
     },
     {
       title: "Tools",
-      text: "Seedance, Magnific, CapCut, ChatGPT, Claude, Canva, Ads Manager, WordPress.",
+      text: "Gemini, Seedance, Magnific, CapCut, ChatGPT, Claude, Canva, Ads Manager, WordPress.",
     },
   ],
   langTitle: "LANGUAGES",
-  langText: "Vietnamese: native. English: conversational.",
+  langText: "Vietnamese: native. English: basic communication.",
   sections: {
     objective: "PROFILE",
     experience: "WORK EXPERIENCE",
@@ -160,8 +160,8 @@ const en = {
   },
   objective: [
     {
-      lead: "Digital Marketing student, Van Lang University",
-      text: " (program completed in 2026), with a 3-month SEO internship at TIN Holdings. My strongest skill is producing video with AI: short films with consistent characters, product videos and short-form video for social media. Looking for a Digital Marketing or ad content role where I make the creative and learn to optimise ads from the data.",
+      lead: "Completed the Digital Marketing program at Van Lang University (2026),",
+      text: " with a 3-month SEO internship at TIN Holdings. My strongest skill is producing video with AI: short films with consistent characters, product videos and short-form video for social media. Looking for a Digital Marketing or ad content role where I make the creative and learn to optimise ads from the data.",
     },
   ],
   experience: [
@@ -179,12 +179,12 @@ const en = {
   ],
   projects: [
     {
-      title: "AI animated and action films (personal)",
-      date: "2026 - now",
+      title: "LE SECRET - AI product film (personal)",
+      date: "2026",
       points: [
-        "Wrote the scripts, designed the characters, generated the shots with AI and edited the films.",
-        "Kept characters consistent across shots using reference character sheets.",
-        "Watch at behance.net/kietdigital.",
+        "Short film for a mini clip fan sold on Shopee: built character sheets, sets and a 12-shot storyboard.",
+        "Kept the lead character consistent across shots; made start and end frames per shot, generated clips with Seedance and upscaled with Magnific.",
+        "Watch the film and process at behance.net/kietdigital.",
       ],
     },
     {
@@ -193,7 +193,7 @@ const en = {
       points: [
         "Planned the project, split the work and tracked the team's progress.",
         "Built a landing page and wrote multi-channel content.",
-        "Set up and ran a Facebook Ads messaging campaign.",
+        "Set up a Facebook Ads messaging campaign as part of the course project.",
       ],
     },
     {

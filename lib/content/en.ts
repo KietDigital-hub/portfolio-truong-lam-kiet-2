@@ -30,7 +30,7 @@ export const en = {
     schoolYears: "2023-2026",
     tagline: "Digital marketing, with AI video as my strongest skill.",
     heroDescription:
-      "I make AI films with consistent characters, product videos and short-form video with generative AI. I completed the Digital Marketing program at Van Lang and did an SEO internship at TinHolding.",
+      "I make AI films with consistent characters, product videos and short-form video with generative AI. I completed the Digital Marketing program at Van Lang and did an SEO internship at TIN Holdings.",
   },
 
   heroStats: [
@@ -41,23 +41,23 @@ export const en = {
   metrics: [
     { value: "8", suffix: "", label: "AI tools in use" },
     { value: "1K+", suffix: "", label: "TikTok followers" },
-    { value: "2026", suffix: "", label: "SEO internship · TinHolding" },
+    { value: "2026", suffix: "", label: "SEO internship · TIN Holdings" },
     { value: "2026", suffix: "", label: "Program completed · Van Lang" },
   ],
 
   hero: {
-    headline: ["AI product video.", "UGC ads.", "Digital marketing."],
+    headline: ["AI product film.", "Short-form video.", "Digital marketing."],
     caption: ["Digital marketing and AI video.", "Truong Lam Kiet."],
     ctaContact: "Get in touch",
     ctaSkills: "See my tools",
     badgeTools: "AI tools in my workflow",
     badgeAgents: "TikTok followers, own channel",
-    traits: ["AI video", "UGC ads", "Facebook Ads", "Content", "SEO"],
+    traits: ["AI video", "Short-form video", "Facebook Ads", "Content", "SEO"],
   },
 
   about: {
     eyebrow: "Background",
-    titleLines: ["Digital Marketing at Van Lang,", "SEO at TinHolding, now AI video."],
+    titleLines: ["Digital Marketing at Van Lang,", "SEO at TIN Holdings, now AI video."],
     readMore: "Read more",
     outsideWork: "Outside work",
     close: "Close",
@@ -75,7 +75,7 @@ export const en = {
     {
       year: "2026",
       icon: "briefcase",
-      title: "SEO Intern, TinHolding",
+      title: "SEO Intern, TIN Holdings",
       blurb: "Internship completed in August 2026.",
       detail:
         "Executed on-page/off-page SEO workflows, keyword research, content optimization, and WordPress site management under weekly KPIs.",
@@ -96,7 +96,7 @@ export const en = {
     eyebrow: "Skills & tools",
     title: "What I do and what I use.",
     description:
-      "Commercial video with generative AI, 3D product scenes in Blender driven by Claude through MCP, and the SEO and paid ads side of marketing.",
+      "Product and film video with generative AI, plus content, SEO and the paid ads side of marketing.",
   },
 
   skills: [
@@ -109,17 +109,10 @@ export const en = {
     },
     {
       icon: "palette",
-      title: "AI Product & UGC Video",
+      title: "AI Product Video",
       description:
-        "Product videos and UGC-style ads made with generative AI: script and shot list, AI images and clips, upscaling, then several ad cuts edited in CapCut.",
+        "Product videos made with generative AI: script and shot list, AI images and clips, upscaling, then editing in CapCut.",
       chips: ["Seedance", "Magnific", "ChatGPT", "Claude", "CapCut"],
-    },
-    {
-      icon: "sparkles",
-      title: "3D with Claude MCP + Blender",
-      description:
-        "Claude connected to Blender through MCP builds product scenes, lighting and camera moves from text instructions. The renders are used as product shots or as start frames for AI video.",
-      chips: ["Claude MCP", "Blender", "3D product scenes"],
     },
     {
       icon: "workflow",
@@ -132,7 +125,7 @@ export const en = {
       icon: "search",
       title: "SEO",
       description:
-        "Keyword research, outlines, SEO articles, on-page optimization and off-page backlinks on WordPress, done under weekly KPIs at TinHolding.",
+        "Keyword research, outlines, SEO articles, on-page optimization and off-page backlinks on WordPress, done under weekly KPIs at TIN Holdings.",
       chips: ["SEO Content", "Keyword research", "Backlinks", "WordPress"],
     },
     {
@@ -146,7 +139,7 @@ export const en = {
 
   experience: {
     eyebrow: "Work experience",
-    introTitle: ["SEO Intern", "at TinHolding,", "May to August 2026."],
+    introTitle: ["SEO Intern", "at TIN Holdings,", "May to August 2026."],
     introLead: "Deliverables tracked against ",
     introHighlight1: "weekly KPIs",
     introMid: " and ",
@@ -154,7 +147,7 @@ export const en = {
     introTail: ".",
     scrollHint: "Scroll to see what I worked on",
     role: "SEO Intern",
-    company: "TinHolding",
+    company: "TIN Holdings",
     companyUrl: "https://tinholdings.com/",
     period: "May 2026 - Aug 2026",
     status: "Completed",
@@ -199,17 +192,17 @@ export const en = {
     ],
   },
 
-  /** Thẻ 1 phần Dự án: dịch vụ video AI (chưa có video mẫu) */
+  /** Thẻ 2 phần Dự án: phim quảng cáo LE SECRET */
   aiProject: {
     eyebrow: "What I make",
-    title: "AI product & UGC video",
+    title: "LE SECRET - AI product film",
     description:
-      "Short commercial videos for products: AI-generated product shots and clips, UGC-style ads, and several cuts of each for ad testing.",
-    tags: ["Product video", "UGC ads", "Seedance", "Magnific", "CapCut"],
+      "A personal project: a spy-heist short film for a mini clip fan sold on Shopee. The lead is my own face, kept consistent across the shots.",
+    tags: ["AI product film", "Gemini", "Seedance", "Magnific"],
     points: [
-      "Script, hooks and shot list written with ChatGPT and Claude.",
-      "Product images and clips generated with Magnific and Seedance, then upscaled.",
-      "Edited in CapCut into versions with different hooks and lengths, ready to test as ads.",
+      "Character sheets, sets and a 12-shot storyboard made first.",
+      "Start and end frames for each shot, then clips generated with Seedance and upscaled with Magnific.",
+      "Watch the full film in the player.",
     ],
   },
 
@@ -224,20 +217,6 @@ export const en = {
       "Character design first, then a reference sheet (front, side, expressions) used for every shot.",
       "Each scene is generated from those references so the character doesn't drift between shots.",
       "Shots cut into a sequence in CapCut.",
-    ],
-  },
-
-  /** Thẻ 3 phần Dự án: quy trình 3D Claude MCP + Blender */
-  workflow: {
-    eyebrow: "Workflow",
-    badgeTop: "3D",
-    badgeBottom: "3D automation",
-    heading: "3D product scenes from text instructions.",
-    title: "Claude MCP + Blender",
-    points: [
-      "Claude controls Blender through MCP and builds the scene from text: objects, materials, lighting and camera.",
-      "A new angle, background or light setup takes one more instruction.",
-      "Renders go into ads as product shots or become start frames for AI video.",
     ],
   },
 
@@ -257,7 +236,7 @@ export const en = {
   cta: {
     eyebrow: "Contact",
     title: "Need product videos or a digital marketer?",
-    text: "I'm open to Digital Marketing roles and freelance AI video work (product videos, UGC ads). Email or message me.",
+    text: "I'm open to Digital Marketing roles and freelance AI video work (product videos, short-form video). Email or message me.",
     email: "Send an email",
   },
 
@@ -272,7 +251,7 @@ export const en = {
     linkBioBadge: "Link in bio",
     linkBioTitle: ["All my links", "in one place"],
     /** {count} sẽ được thay bằng số kênh */
-    linkBioText: "One page with all {count} channels: social, portfolio, code and contact.",
+    linkBioText: "One page with my social accounts, portfolio and contact.",
     outroTitle: "{count} channels",
     outroText: "Social accounts, portfolio and contact details. Facebook or email gets the fastest reply.",
     outroExperience: "See my experience",
@@ -320,24 +299,20 @@ export const en = {
     tools: {
       title: "Tools I use.",
       description:
-        "Generative AI for film, product video and images, Blender with Claude MCP for 3D, and the ad and SEO tools from marketing work.",
-      focus: ["AI film, consistent characters", "AI product video", "UGC ads", "Claude MCP + Blender"],
+        "Generative AI for film, product video and images, plus the ad and SEO tools from marketing work.",
+      focus: ["AI film, consistent characters", "AI product video", "Short-form video", "Facebook Ads basics"],
       alsoLabel: "Also",
       hint: "Tap a tool to spin it",
     },
     experience: {
       openHint: "Click the swirl to see what I did",
       openButton: "See what I did",
-      dialogLabel: "What I did at TinHolding",
+      dialogLabel: "What I did at TIN Holdings",
       close: "Close",
       prev: "Previous",
       next: "Next",
       tabKpi: "KPIs",
       tabTakeaway: "Takeaway",
-    },
-    project: {
-      placeholderTitle: "Samples coming soon",
-      placeholderText: "Video samples will go here.",
     },
     finale: {
       title: "Let's work",

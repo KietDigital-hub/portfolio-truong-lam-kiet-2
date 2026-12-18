@@ -29,7 +29,7 @@ export const vi: SiteContent = {
     schoolYears: "2023-2026",
     tagline: "Digital marketing, thế mạnh là video AI.",
     heroDescription:
-      "Làm phim AI đồng nhất nhân vật, video sản phẩm và video ngắn bằng AI tạo sinh. Đã hoàn thành chương trình Digital Marketing tại Văn Lang và thực tập SEO tại TinHolding.",
+      "Làm phim AI đồng nhất nhân vật, video sản phẩm và video ngắn bằng AI tạo sinh. Đã hoàn thành chương trình Digital Marketing tại Văn Lang và thực tập SEO tại TIN Holdings.",
   },
 
   heroStats: [
@@ -40,23 +40,23 @@ export const vi: SiteContent = {
   metrics: [
     { value: "8", suffix: "", label: "Công cụ AI đang dùng" },
     { value: "1K+", suffix: "", label: "Người theo dõi TikTok" },
-    { value: "2026", suffix: "", label: "Thực tập SEO · TinHolding" },
+    { value: "2026", suffix: "", label: "Thực tập SEO · TIN Holdings" },
     { value: "2026", suffix: "", label: "Hoàn thành chương trình · Văn Lang" },
   ],
 
   hero: {
-    headline: ["Video AI sản phẩm.", "Quảng cáo UGC.", "Digital marketing."],
+    headline: ["Phim AI sản phẩm.", "Video ngắn.", "Digital marketing."],
     caption: ["Digital marketing và video AI.", "Trương Lâm Kiệt."],
     ctaContact: "Liên hệ",
     ctaSkills: "Xem công cụ",
     badgeTools: "công cụ AI đang dùng",
     badgeAgents: "người theo dõi kênh TikTok cá nhân",
-    traits: ["Video AI", "Quảng cáo UGC", "Facebook Ads", "Nội dung", "SEO"],
+    traits: ["Video AI", "Video ngắn", "Facebook Ads", "Nội dung", "SEO"],
   },
 
   about: {
     eyebrow: "Lộ trình",
-    titleLines: ["Digital Marketing tại Văn Lang,", "SEO tại TinHolding, giờ làm video AI."],
+    titleLines: ["Digital Marketing tại Văn Lang,", "SEO tại TIN Holdings, giờ làm video AI."],
     readMore: "Xem thêm",
     outsideWork: "Ngoài giờ làm",
     close: "Đóng",
@@ -74,7 +74,7 @@ export const vi: SiteContent = {
     {
       year: "2026",
       icon: "briefcase",
-      title: "Thực tập sinh SEO, TinHolding",
+      title: "Thực tập sinh SEO, TIN Holdings",
       blurb: "Hoàn thành kỳ thực tập tháng 8/2026.",
       detail:
         "Thực hiện quy trình SEO On-page/Off-page, nghiên cứu từ khóa, tối ưu bài viết và quản trị nội dung website WordPress theo KPI hàng tuần.",
@@ -99,7 +99,7 @@ export const vi: SiteContent = {
     eyebrow: "Kỹ năng & Công cụ",
     title: "Việc mình làm và công cụ mình dùng.",
     description:
-      "Video thương mại bằng AI tạo sinh, cảnh 3D sản phẩm trong Blender do Claude điều khiển qua MCP, cùng mảng SEO và quảng cáo trả phí.",
+      "Video sản phẩm và phim bằng AI tạo sinh, cùng nội dung, SEO và quảng cáo trả phí.",
   },
 
   skills: [
@@ -112,17 +112,10 @@ export const vi: SiteContent = {
     },
     {
       icon: "palette",
-      title: "Video AI Sản phẩm & UGC",
+      title: "Video AI Sản phẩm",
       description:
-        "Video quảng bá sản phẩm và video quảng cáo dạng UGC làm bằng AI tạo sinh: kịch bản và shot list, hình và clip AI, upscale, rồi dựng nhiều bản quảng cáo trên CapCut.",
+        "Video quảng bá sản phẩm làm bằng AI tạo sinh: kịch bản và shot list, hình và clip AI, upscale, rồi dựng trên CapCut.",
       chips: ["Seedance", "Magnific", "ChatGPT", "Claude", "CapCut"],
-    },
-    {
-      icon: "sparkles",
-      title: "3D với Claude MCP + Blender",
-      description:
-        "Claude kết nối với Blender qua MCP để dựng cảnh sản phẩm, ánh sáng và chuyển động camera từ câu lệnh. Bản render dùng làm ảnh sản phẩm hoặc khung hình đầu cho video AI.",
-      chips: ["Claude MCP", "Blender", "Cảnh 3D sản phẩm"],
     },
     {
       icon: "workflow",
@@ -135,7 +128,7 @@ export const vi: SiteContent = {
       icon: "search",
       title: "SEO",
       description:
-        "Nghiên cứu từ khóa, lên outline, viết bài SEO, tối ưu on-page và làm backlink off-page trên WordPress theo KPI hàng tuần tại TinHolding.",
+        "Nghiên cứu từ khóa, lên outline, viết bài SEO, tối ưu on-page và làm backlink off-page trên WordPress theo KPI hàng tuần tại TIN Holdings.",
       chips: ["Content SEO", "Nghiên cứu từ khóa", "Backlink", "WordPress"],
     },
     {
@@ -149,7 +142,7 @@ export const vi: SiteContent = {
 
   experience: {
     eyebrow: "Kinh nghiệm làm việc",
-    introTitle: ["Thực tập sinh SEO", "tại TinHolding,", "tháng 5 đến tháng 8/2026."],
+    introTitle: ["Thực tập sinh SEO", "tại TIN Holdings,", "tháng 5 đến tháng 8/2026."],
     introLead: "Kết quả được đo theo ",
     introHighlight1: "KPI hàng tuần",
     introMid: " và ",
@@ -157,7 +150,7 @@ export const vi: SiteContent = {
     introTail: ".",
     scrollHint: "Cuộn để xem các đầu việc",
     role: "Thực tập sinh SEO",
-    company: "TinHolding",
+    company: "TIN Holdings",
     companyUrl: "https://tinholdings.com/",
     period: "05/2026 - 08/2026",
     status: "Đã hoàn thành",
@@ -204,14 +197,14 @@ export const vi: SiteContent = {
 
   aiProject: {
     eyebrow: "Sản phẩm làm ra",
-    title: "Video AI sản phẩm & UGC",
+    title: "LE SECRET - Phim AI sản phẩm",
     description:
-      "Video thương mại ngắn cho sản phẩm: ảnh và clip sản phẩm tạo bằng AI, video quảng cáo dạng UGC, mỗi video có nhiều bản cắt để test quảng cáo.",
-    tags: ["Video sản phẩm", "Quảng cáo UGC", "Seedance", "Magnific", "CapCut"],
+      "Dự án cá nhân: phim ngắn trộm báo cho chiếc quạt kẹp mini bán trên Shopee. Nhân vật chính là gương mặt của mình, giữ đồng nhất qua các cảnh.",
+    tags: ["Phim AI sản phẩm", "Gemini", "Seedance", "Magnific"],
     points: [
-      "Kịch bản, hook và shot list viết cùng ChatGPT và Claude.",
-      "Ảnh và clip sản phẩm tạo bằng Magnific và Seedance, sau đó upscale.",
-      "Dựng trên CapCut thành nhiều bản khác hook và độ dài để test quảng cáo.",
+      "Làm trước bảng nhân vật, bối cảnh và storyboard 12 cảnh.",
+      "Mỗi cảnh có khung đầu và khung cuối, sau đó tạo clip bằng Seedance và upscale bằng Magnific.",
+      "Xem phim đầy đủ ngay trong khung phát.",
     ],
   },
 
@@ -225,19 +218,6 @@ export const vi: SiteContent = {
       "Thiết kế nhân vật trước, làm bảng tham chiếu (chính diện, góc nghiêng, biểu cảm) dùng cho mọi cảnh.",
       "Mỗi cảnh được tạo từ bộ tham chiếu đó để nhân vật không bị lệch giữa các cảnh quay.",
       "Ghép các cảnh thành phim trên CapCut.",
-    ],
-  },
-
-  workflow: {
-    eyebrow: "Quy trình",
-    badgeTop: "3D",
-    badgeBottom: "Tự động hóa 3D",
-    heading: "Cảnh 3D sản phẩm dựng từ câu lệnh.",
-    title: "Claude MCP + Blender",
-    points: [
-      "Claude điều khiển Blender qua MCP và dựng cảnh từ câu lệnh: vật thể, chất liệu, ánh sáng và camera.",
-      "Đổi góc máy, nền hoặc ánh sáng chỉ cần thêm một câu lệnh.",
-      "Bản render dùng làm ảnh sản phẩm trong quảng cáo hoặc khung hình đầu cho video AI.",
     ],
   },
 
@@ -256,7 +236,7 @@ export const vi: SiteContent = {
   cta: {
     eyebrow: "Liên hệ",
     title: "Cần video sản phẩm hoặc người làm digital marketing?",
-    text: "Mình nhận vị trí Digital Marketing và việc freelance video AI (video sản phẩm, quảng cáo UGC). Gửi email hoặc nhắn tin cho mình.",
+    text: "Mình nhận vị trí Digital Marketing và việc freelance video AI (video sản phẩm, video ngắn). Gửi email hoặc nhắn tin cho mình.",
     email: "Gửi email",
   },
 
@@ -270,7 +250,7 @@ export const vi: SiteContent = {
     home: "Trang chủ",
     linkBioBadge: "Link in bio",
     linkBioTitle: ["Tất cả link của mình", "ở một chỗ"],
-    linkBioText: "Một trang chứa cả {count} kênh: mạng xã hội, portfolio, code và liên hệ.",
+    linkBioText: "Một trang gom mạng xã hội, portfolio và liên hệ của mình.",
     outroTitle: "{count} kênh",
     outroText: "Mạng xã hội, portfolio và thông tin liên hệ. Facebook hoặc email là cách liên hệ nhanh nhất.",
     outroExperience: "Xem kinh nghiệm",
@@ -317,24 +297,20 @@ export const vi: SiteContent = {
     tools: {
       title: "Công cụ mình dùng.",
       description:
-        "AI tạo sinh cho phim, video sản phẩm và hình ảnh, Blender với Claude MCP cho 3D, cùng các công cụ quảng cáo và SEO.",
-      focus: ["Phim AI đồng nhất nhân vật", "Video AI sản phẩm", "Quảng cáo UGC", "Claude MCP + Blender"],
+        "AI tạo sinh cho phim, video sản phẩm và hình ảnh, cùng các công cụ quảng cáo và SEO.",
+      focus: ["Phim AI đồng nhất nhân vật", "Video AI sản phẩm", "Video ngắn", "Facebook Ads cơ bản"],
       alsoLabel: "Ngoài ra",
       hint: "Bấm vào công cụ để xoay",
     },
     experience: {
       openHint: "Bấm vào vòng xoáy để xem các đầu việc",
       openButton: "Xem các đầu việc",
-      dialogLabel: "Việc mình đã làm tại TinHolding",
+      dialogLabel: "Việc mình đã làm tại TIN Holdings",
       close: "Đóng",
       prev: "Trước",
       next: "Tiếp",
       tabKpi: "KPI",
       tabTakeaway: "Điều rút ra",
-    },
-    project: {
-      placeholderTitle: "Sắp có video mẫu",
-      placeholderText: "Video mẫu sẽ được đặt ở đây.",
     },
     finale: {
       title: "Cùng làm việc",
